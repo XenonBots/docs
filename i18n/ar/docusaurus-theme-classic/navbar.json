@@ -1,0 +1,21 @@
+{
+  "title": {
+    "message": "دليل XenonBots"
+  },
+  "logo.alt": {
+    "message": "شعار XenonBots"
+  },
+  "item.label.Guides": {
+    "message": "الأدلة"
+  },
+  "item.label.Changelog": {
+    "message": "التحديثات"
+  },
+  "item.label.Dashboard": {
+    "message": "لوحة التحكم"
+  },
+  "item.label.Support": {
+    "message": "الدعم",
+    "description": "Navbar item with label Support"
+  }
+}

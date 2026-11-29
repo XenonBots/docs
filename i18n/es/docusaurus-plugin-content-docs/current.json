@@ -1,0 +1,17 @@
+{
+  "sidebar.guides.category.Getting started": {
+    "message": "Primeros pasos"
+  },
+  "sidebar.guides.category.Community": {
+    "message": "Comunidad"
+  },
+  "sidebar.guides.category.Support and safety": {
+    "message": "Soporte y seguridad"
+  },
+  "sidebar.guides.category.Automation": {
+    "message": "Automatización"
+  },
+  "sidebar.guides.category.Account and help": {
+    "message": "Cuenta y ayuda"
+  }
+}

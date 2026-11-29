@@ -1,0 +1,98 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Ara…"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Tüm sonuçları gör"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sonuç bulunamadı"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "“{query}” için sonuçlar"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Belgelerde ara"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Sonuç bulunamadı"
+  },
+  "home.title": {
+    "message": "Belgeler"
+  },
+  "home.description": {
+    "message": "XenonBots’u kurmayı ve Discord sunucunuzun özelliklerini yönetmeyi öğrenin."
+  },
+  "home.hero.lead": {
+    "message": "XenonBots"
+  },
+  "home.hero.accent": {
+    "message": "Belgeler"
+  },
+  "home.hero.summary": {
+    "message": "Discord sunucunuz için moderasyonu, destek taleplerini ve otomasyonu ayarlayın."
+  },
+  "home.hero.start": {
+    "message": "Başlayın"
+  },
+  "home.hero.search": {
+    "message": "Rehberlerde ara"
+  },
+  "home.browse": {
+    "message": "Özelliklere göre göz at"
+  },
+  "home.whatsNew": {
+    "message": "Yenilikler"
+  },
+  "home.help.title": {
+    "message": "Yardıma mı ihtiyacınız var?"
+  },
+  "home.help.summary": {
+    "message": "Kurulum sorunlarını çözün veya XenonBots ekibine ulaşın."
+  },
+  "home.help.troubleshooting": {
+    "message": "Sorun giderme"
+  },
+  "home.help.discord": {
+    "message": "Discord desteği"
+  },
+  "home.guide.setup.title": {
+    "message": "Başlangıç"
+  },
+  "home.guide.setup.description": {
+    "message": "XenonBots’u ekleyin, sunucunuzu seçin ve izinleri ayarlayın."
+  },
+  "home.guide.welcome.title": {
+    "message": "Karşılama ve veda"
+  },
+  "home.guide.welcome.description": {
+    "message": "Yeni üyeleri karşılayın ve ayrılan üyelere veda mesajı gönderin."
+  },
+  "home.guide.tickets.title": {
+    "message": "Destek talepleri"
+  },
+  "home.guide.tickets.description": {
+    "message": "Destek paneli yayınlayın ve ekibinize taleplere erişim verin."
+  },
+  "home.guide.moderation.title": {
+    "message": "Moderasyon ve güvenlik"
+  },
+  "home.guide.moderation.description": {
+    "message": "Topluluğunuz için AutoMod ve Anti-Nuke’u yapılandırın."
+  },
+  "home.guide.levels.title": {
+    "message": "Seviyeler ve çekilişler"
+  },
+  "home.guide.levels.description": {
+    "message": "Aktif üyeleri ödüllendirin ve çekilişler düzenleyin."
+  },
+  "home.guide.premium.title": {
+    "message": "Premium ve faturalandırma"
+  },
+  "home.guide.premium.description": {
+    "message": "Sunucunuzun planını, ödemelerini ve yenilemesini yönetin."
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 belge bulundu|{count} belge bulundu"
+  }
+}

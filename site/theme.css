@@ -257,3 +257,42 @@ input:focus-visible {
     height: 2.05rem;
   }
 }
+
+html[lang='ar'] {
+  --ifm-font-family-base: 'Noto Sans Arabic Variable', 'Inter Variable', system-ui, sans-serif;
+  --xenon-display-font: 'Noto Sans Arabic Variable', 'Space Grotesk Variable', system-ui, sans-serif;
+}
+
+html[lang='ru'] {
+  --xenon-display-font: 'Inter Variable', system-ui, sans-serif;
+}
+
+html[lang='ar'] .navbar__title,
+html[lang='ar'] .theme-doc-markdown :is(h1, h2) {
+  letter-spacing: normal;
+  line-height: 1.35;
+}
+
+/* The search plugin renders this container with dir="ltr". */
+/* rtl:begin:ignore */
+html[dir='rtl'] .navbar__search > button {
+  right: auto;
+  left: .8rem;
+}
+
+@media (min-width: 577px) {
+  html[dir='rtl'] .navbar__search > div:has(> kbd) {
+    right: auto;
+    left: 10px;
+  }
+
+  html[dir='rtl'] .navbar input.navbar__search-input {
+    direction: rtl;
+    padding: 0 2.25em 0 5em;
+  }
+
+  html[dir='rtl'] .navbar input.navbar__search-input:focus {
+    padding-left: 2.25em;
+  }
+}
+/* rtl:end:ignore */

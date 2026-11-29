@@ -1,5 +1,6 @@
 const useCustomDomain = process.env.XENON_DOCS_CUSTOM_DOMAIN === '1';
 const baseUrl = useCustomDomain ? '/' : '/docs/';
+const locales = ['en', 'ar', 'fr', 'es', 'de', 'tr', 'ru'];
 
 export default {
   title: 'XenonBots Docs',
@@ -13,6 +14,19 @@ export default {
   organizationName: 'XenonBots',
   projectName: 'docs',
   trailingSlash: true,
+  i18n: {
+    defaultLocale: 'en',
+    locales,
+    localeConfigs: {
+      en: { label: 'English' },
+      ar: { label: 'العربية', direction: 'rtl' },
+      fr: { label: 'Français' },
+      es: { label: 'Español' },
+      de: { label: 'Deutsch' },
+      tr: { label: 'Türkçe' },
+      ru: { label: 'Русский' },
+    },
+  },
   onBrokenLinks: 'throw',
   markdown: { hooks: { onBrokenMarkdownLinks: 'throw' } },
   presets: [
@@ -21,6 +35,7 @@ export default {
         routeBasePath: '/',
         sidebarPath: './sidebars.mjs',
         editUrl: 'https://github.com/XenonBots/docs/tree/main/',
+        editLocalizedFiles: true,
       },
       blog: false,
       theme: { customCss: './site/theme.css' },
@@ -31,7 +46,7 @@ export default {
       hashed: true,
       indexBlog: false,
       docsRouteBasePath: '/',
-      language: 'en',
+      language: locales,
     }],
   ],
   themeConfig: {
@@ -42,6 +57,7 @@ export default {
       items: [
         { type: 'docSidebar', sidebarId: 'guides', position: 'left', label: 'Guides' },
         { to: '/changelog', position: 'left', label: 'Changelog' },
+        { type: 'localeDropdown', position: 'right' },
         { href: 'https://xenonbots.com/dashboard', position: 'right', label: 'Dashboard', className: 'xenon-navbar-dashboard' },
       ],
     },

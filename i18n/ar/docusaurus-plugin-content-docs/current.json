@@ -1,0 +1,21 @@
+{
+  "version.label": {
+    "message": "الحالي",
+    "description": "The label for version current"
+  },
+  "sidebar.guides.category.Getting started": {
+    "message": "ابدأ من هنا"
+  },
+  "sidebar.guides.category.Community": {
+    "message": "إدارة المجتمع"
+  },
+  "sidebar.guides.category.Support and safety": {
+    "message": "الدعم والحماية"
+  },
+  "sidebar.guides.category.Automation": {
+    "message": "الأتمتة"
+  },
+  "sidebar.guides.category.Account and help": {
+    "message": "الحساب والمساعدة"
+  }
+}

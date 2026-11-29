@@ -1,0 +1,17 @@
+{
+  "title": {
+    "message": "XenonBots Belgeleri"
+  },
+  "logo.alt": {
+    "message": "XenonBots maskotu"
+  },
+  "item.label.Guides": {
+    "message": "Rehberler"
+  },
+  "item.label.Changelog": {
+    "message": "Yenilikler"
+  },
+  "item.label.Dashboard": {
+    "message": "Kontrol paneli"
+  }
+}

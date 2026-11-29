@@ -35,6 +35,11 @@
   letter-spacing: -.07em;
 }
 
+html[lang='ar'] .hero h1 {
+  letter-spacing: normal;
+  line-height: 1.2;
+}
+
 .hero h1 span {
   display: block;
   color: var(--accent);
@@ -100,7 +105,8 @@
 .heroVisual {
   position: absolute;
   z-index: 0;
-  inset: 0 0 0 auto;
+  inset-block: 0;
+  inset-inline-end: 0;
   width: 51%;
   overflow: hidden;
   background: radial-gradient(ellipse at 58% 52%, #3a5325 1%, #25351d 38%, #171e1500 72%);
@@ -118,7 +124,8 @@
 .ringInner,
 .ringOuter {
   position: absolute;
-  inset: 50% auto auto 57%;
+  inset-block-start: 50%;
+  inset-inline-start: 57%;
   aspect-ratio: 1;
   border: 1px solid #a6d78535;
   border-radius: 50%;
@@ -137,7 +144,8 @@
 
 .heroVisual img {
   position: absolute;
-  inset: 50% auto auto 57%;
+  inset-block-start: 50%;
+  inset-inline-start: 57%;
   display: block;
   width: min(62%, 356px);
   height: auto;
@@ -334,7 +342,8 @@
 
   .heroVisual {
     position: relative;
-    inset: auto;
+    inset-block: auto;
+    inset-inline: auto;
     width: 100%;
     height: 162px;
     margin-top: 5px;
@@ -343,7 +352,7 @@
   .heroVisual img,
   .ringInner,
   .ringOuter {
-    left: 52%;
+    inset-inline-start: 52%;
   }
 
   .heroVisual img {
@@ -391,4 +400,16 @@
   .cardArrow {
     transition: none;
   }
+}
+
+html[lang='ar'] .sectionHeader h2,
+html[lang='ar'] .help h2,
+html[lang='ar'] .guideCard h3 {
+  letter-spacing: normal;
+}
+
+html[dir='rtl'] .primaryAction svg,
+html[dir='rtl'] .sectionHeader .sectionLink svg,
+html[dir='rtl'] .cardArrow {
+  scale: -1 1;
 }

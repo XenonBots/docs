@@ -1,0 +1,20 @@
+{
+  "link.item.label.Website": {
+    "message": "Сайт"
+  },
+  "link.item.label.Premium plans": {
+    "message": "Тарифы Premium"
+  },
+  "link.title.Resources": {
+    "message": "Ресурсы"
+  },
+  "link.item.label.GitHub community": {
+    "message": "Сообщество GitHub"
+  },
+  "link.item.label.Discord support": {
+    "message": "Поддержка в Discord"
+  },
+  "link.item.label.Changelog": {
+    "message": "Что нового"
+  }
+}

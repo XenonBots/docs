@@ -1,0 +1,17 @@
+{
+  "sidebar.guides.category.Getting started": {
+    "message": "Начало работы"
+  },
+  "sidebar.guides.category.Community": {
+    "message": "Сообщество"
+  },
+  "sidebar.guides.category.Support and safety": {
+    "message": "Поддержка и защита"
+  },
+  "sidebar.guides.category.Automation": {
+    "message": "Автоматизация"
+  },
+  "sidebar.guides.category.Account and help": {
+    "message": "Аккаунт и помощь"
+  }
+}

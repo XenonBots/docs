@@ -1,0 +1,17 @@
+{
+  "sidebar.guides.category.Getting started": {
+    "message": "Başlangıç"
+  },
+  "sidebar.guides.category.Community": {
+    "message": "Topluluk"
+  },
+  "sidebar.guides.category.Support and safety": {
+    "message": "Destek ve güvenlik"
+  },
+  "sidebar.guides.category.Automation": {
+    "message": "Otomasyon"
+  },
+  "sidebar.guides.category.Account and help": {
+    "message": "Hesap ve yardım"
+  }
+}

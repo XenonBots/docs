@@ -1,0 +1,98 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Поиск…"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Показать все результаты"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Ничего не найдено"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Результаты поиска «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Поиск по документации"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Ничего не найдено"
+  },
+  "home.title": {
+    "message": "Документация"
+  },
+  "home.description": {
+    "message": "Узнайте, как настроить XenonBots и управлять возможностями сервера Discord."
+  },
+  "home.hero.lead": {
+    "message": "XenonBots"
+  },
+  "home.hero.accent": {
+    "message": "Документация"
+  },
+  "home.hero.summary": {
+    "message": "Настройте модерацию, тикеты и автоматизацию для сервера Discord."
+  },
+  "home.hero.start": {
+    "message": "Начать"
+  },
+  "home.hero.search": {
+    "message": "Поиск по руководствам"
+  },
+  "home.browse": {
+    "message": "Руководства по функциям"
+  },
+  "home.whatsNew": {
+    "message": "Что нового"
+  },
+  "home.help.title": {
+    "message": "Нужна помощь?"
+  },
+  "home.help.summary": {
+    "message": "Найдите решение проблемы с настройкой или свяжитесь с командой XenonBots."
+  },
+  "home.help.troubleshooting": {
+    "message": "Решение проблем"
+  },
+  "home.help.discord": {
+    "message": "Поддержка в Discord"
+  },
+  "home.guide.setup.title": {
+    "message": "Начало работы"
+  },
+  "home.guide.setup.description": {
+    "message": "Добавьте XenonBots, выберите сервер и настройте права."
+  },
+  "home.guide.welcome.title": {
+    "message": "Приветствие и прощание"
+  },
+  "home.guide.welcome.description": {
+    "message": "Приветствуйте новых участников и отправляйте сообщения об уходе."
+  },
+  "home.guide.tickets.title": {
+    "message": "Тикеты"
+  },
+  "home.guide.tickets.description": {
+    "message": "Опубликуйте панель поддержки и предоставьте команде доступ к тикетам."
+  },
+  "home.guide.moderation.title": {
+    "message": "Модерация и защита"
+  },
+  "home.guide.moderation.description": {
+    "message": "Настройте AutoMod и Anti-Nuke для своего сообщества."
+  },
+  "home.guide.levels.title": {
+    "message": "Уровни и розыгрыши"
+  },
+  "home.guide.levels.description": {
+    "message": "Награждайте активных участников и проводите розыгрыши."
+  },
+  "home.guide.premium.title": {
+    "message": "Premium и оплата"
+  },
+  "home.guide.premium.description": {
+    "message": "Управляйте тарифом, платежами и продлением подписки."
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Найден {count} документ|Найдено {count} документа|Найдено {count} документов|Найдено документов: {count}"
+  }
+}

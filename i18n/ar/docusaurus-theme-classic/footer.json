@@ -1,0 +1,28 @@
+{
+  "link.title.XenonBots": {
+    "message": "XenonBots",
+    "description": "The title of the footer links column with title=XenonBots in the footer"
+  },
+  "link.item.label.Website": {
+    "message": "الموقع"
+  },
+  "link.item.label.GitHub community": {
+    "message": "مجتمع GitHub"
+  },
+  "link.item.label.Discord support": {
+    "message": "دعم Discord"
+  },
+  "copyright": {
+    "message": "© 2026 XenonBots",
+    "description": "The footer copyright"
+  },
+  "link.item.label.Premium plans": {
+    "message": "خطط Premium"
+  },
+  "link.title.Resources": {
+    "message": "الموارد"
+  },
+  "link.item.label.Changelog": {
+    "message": "التحديثات"
+  }
+}

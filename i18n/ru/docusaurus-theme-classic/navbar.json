@@ -1,0 +1,17 @@
+{
+  "title": {
+    "message": "Справка XenonBots"
+  },
+  "logo.alt": {
+    "message": "Талисман XenonBots"
+  },
+  "item.label.Guides": {
+    "message": "Руководства"
+  },
+  "item.label.Changelog": {
+    "message": "Что нового"
+  },
+  "item.label.Dashboard": {
+    "message": "Панель управления"
+  }
+}

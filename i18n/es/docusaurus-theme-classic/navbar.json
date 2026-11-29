@@ -1,0 +1,17 @@
+{
+  "title": {
+    "message": "Documentación de XenonBots"
+  },
+  "logo.alt": {
+    "message": "Mascota de XenonBots"
+  },
+  "item.label.Guides": {
+    "message": "Guías"
+  },
+  "item.label.Changelog": {
+    "message": "Novedades"
+  },
+  "item.label.Dashboard": {
+    "message": "Panel de control"
+  }
+}

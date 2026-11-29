@@ -1,0 +1,20 @@
+{
+  "link.item.label.Website": {
+    "message": "Web sitesi"
+  },
+  "link.item.label.Premium plans": {
+    "message": "Premium planları"
+  },
+  "link.title.Resources": {
+    "message": "Kaynaklar"
+  },
+  "link.item.label.GitHub community": {
+    "message": "GitHub topluluğu"
+  },
+  "link.item.label.Discord support": {
+    "message": "Discord desteği"
+  },
+  "link.item.label.Changelog": {
+    "message": "Yenilikler"
+  }
+}

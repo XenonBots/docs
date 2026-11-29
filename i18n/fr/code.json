@@ -1,0 +1,98 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Rechercher…"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Voir tous les résultats"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Aucun résultat"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Résultats pour « {query} »"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Rechercher dans la documentation"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Aucun résultat"
+  },
+  "home.title": {
+    "message": "Documentation"
+  },
+  "home.description": {
+    "message": "Découvrez comment configurer XenonBots et gérer les fonctionnalités de votre serveur Discord."
+  },
+  "home.hero.lead": {
+    "message": "XenonBots"
+  },
+  "home.hero.accent": {
+    "message": "Documentation"
+  },
+  "home.hero.summary": {
+    "message": "Configurez la modération, les tickets et l’automatisation de votre serveur Discord."
+  },
+  "home.hero.start": {
+    "message": "Premiers pas"
+  },
+  "home.hero.search": {
+    "message": "Rechercher"
+  },
+  "home.browse": {
+    "message": "Explorer par fonctionnalité"
+  },
+  "home.whatsNew": {
+    "message": "Nouveautés"
+  },
+  "home.help.title": {
+    "message": "Besoin d’aide ?"
+  },
+  "home.help.summary": {
+    "message": "Résolvez un problème de configuration ou contactez l’équipe XenonBots."
+  },
+  "home.help.troubleshooting": {
+    "message": "Dépannage"
+  },
+  "home.help.discord": {
+    "message": "Assistance Discord"
+  },
+  "home.guide.setup.title": {
+    "message": "Premiers pas"
+  },
+  "home.guide.setup.description": {
+    "message": "Ajoutez XenonBots, choisissez votre serveur et configurez les permissions."
+  },
+  "home.guide.welcome.title": {
+    "message": "Arrivées et départs"
+  },
+  "home.guide.welcome.description": {
+    "message": "Accueillez les nouveaux membres et envoyez des messages de départ."
+  },
+  "home.guide.tickets.title": {
+    "message": "Tickets"
+  },
+  "home.guide.tickets.description": {
+    "message": "Publiez un panneau d’assistance et donnez accès aux tickets à votre équipe."
+  },
+  "home.guide.moderation.title": {
+    "message": "Modération et sécurité"
+  },
+  "home.guide.moderation.description": {
+    "message": "Configurez AutoMod et Anti-Nuke pour votre communauté."
+  },
+  "home.guide.levels.title": {
+    "message": "Niveaux et concours"
+  },
+  "home.guide.levels.description": {
+    "message": "Récompensez les membres actifs et organisez des concours."
+  },
+  "home.guide.premium.title": {
+    "message": "Premium et facturation"
+  },
+  "home.guide.premium.description": {
+    "message": "Gérez l’abonnement du serveur, les paiements et le renouvellement."
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 document trouvé|{count} documents trouvés|{count} documents trouvés"
+  }
+}

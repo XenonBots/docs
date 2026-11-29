@@ -1,0 +1,20 @@
+{
+  "link.item.label.Website": {
+    "message": "Sitio oficial"
+  },
+  "link.item.label.Premium plans": {
+    "message": "Planes Premium"
+  },
+  "link.title.Resources": {
+    "message": "Recursos"
+  },
+  "link.item.label.GitHub community": {
+    "message": "Comunidad de GitHub"
+  },
+  "link.item.label.Discord support": {
+    "message": "Soporte en Discord"
+  },
+  "link.item.label.Changelog": {
+    "message": "Novedades"
+  }
+}
