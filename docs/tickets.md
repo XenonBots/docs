@@ -12,3 +12,9 @@ Use **Ticketing** to publish the message members use to open support tickets. Pr
 Suggested panel text: **Need help? Open a ticket and tell us what you need.**
 
 If members see the panel and get an error opening tickets, check the bot's permissions on the ticket category and whether there is room for another channel.
+
+## Panel, routing, and staff workflow
+
+In **Ticket panel**, configure text and a launcher. Choose its category, staff roles, label, and optional emoji. Premium can use multiple launchers, a dropdown, and required questions. Save, then send the panel to a channel visible to members. Check each launcher with a member account and confirm a regular member cannot see someone else’s ticket.
+
+Use **Behavior & protection** for open-ticket limits, opening hours, cooldown, and automatic closing or deletion. Use **System messages** for open and close text and **Ticket logs** for staff records and transcripts where available. Free servers have one button and one open ticket per member. If a category fills up, the launcher can notify the requester or use an overflow category if configured and Discord permits it. See [permissions](permissions.md) and [message variables](message-variables.md).

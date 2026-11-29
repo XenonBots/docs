@@ -2,9 +2,10 @@
 title: "Benachrichtigungen für soziale Netzwerke"
 ---
 
-1. Wähle unter **Social-Media-Benachrichtigungen** einen Anbieter aus dem Dashboard.
-2. Füge das Quellkonto hinzu oder verknüpfe es wie vom Anbieter angegeben.
-3. Wähle den Discord-Zielkanal, prüfe die Benachrichtigung und speichere.
-4. Prüfe den Verbindungsstatus und warte auf ein neues Ereignis im Quellkonto.
+## YouTube-Hinweise
 
-Fehlt eine Benachrichtigung, prüfe Verbindung und Quellkonto sowie die Berechtigungen zum Sehen des Kanals und Senden von Nachrichten und Embeds.
+YouTube-Hinweise erfordern Premium für den gewählten Server. Öffne die YouTube-Hinweise, gib die öffentliche Kanaladresse oder den Handle ein und wähle den Discord-Kanal. Aktiviere und speichere. Anbieter mit dem Hinweis Demnächst warten auf ihre Freigabe.
+
+## Nachricht und Zustellung
+
+Nutze `{title}` und `{url}` in der Nachricht oder den angebotenen Feldern. Siehe [Variablen](message-variables.md). Für `@everyone` oder `@here` prüfst du die Berechtigung des Bots. Fehlt der Hinweis, prüfe Quelle, Kanal, Premium und Berechtigungen. Prüfe ein neues öffentliches Video der Quelle.

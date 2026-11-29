@@ -20,3 +20,9 @@ Hallo {user}, willkommen auf {server}! 👋
 ~~~
 
 `{user}` zeigt eine Discord-Erwähnung an, `{userName}` einen Namen ohne Erwähnung und `{server}` den Servernamen. Fehlt die Abschiedsnachricht, prüfe ihren eigenen Schalter, den Zielkanal und die Sendeberechtigung des Bots.
+
+## Versand, Begrüßungskarte und Rollen
+
+Wähle eine Direktnachricht oder einen öffentlichen Kanal. Discord-Datenschutzeinstellungen können DMs blockieren. Für den Abschied legst du einen eigenen Kanal fest. Wähle bei der Willkommenskarte einen transparenten Hintergrund, ein Bild oder einen Verlauf. Positioniere Avatar, Name und Text in der Vorschau und speichere, ob die Karte mit oder vor der Nachricht gesendet wird. Wähle automatische Rollen für Beitritte und zusätzliche Bot-Rollen. XenonBots braucht Rollen verwalten und muss oberhalb der Zielrollen stehen.
+
+Teste Beitritt und Austritt und prüfe beide Ziele. Siehe [Variablen](message-variables.md).

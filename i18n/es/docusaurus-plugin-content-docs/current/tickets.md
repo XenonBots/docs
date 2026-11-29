@@ -12,3 +12,9 @@ Prepara un canal visible para el panel, una categoría para los tickets y un rol
 Texto sugerido **¿Necesitas ayuda? Abre un ticket y cuéntanos cómo podemos ayudarte.**
 
 Si falla la apertura de un ticket, revisa los permisos del bot y el espacio disponible en la categoría.
+
+## Panel, asignación y atención
+
+Configura el texto y el botón, elige la categoría, los roles de soporte y la etiqueta. Premium admite varias opciones, menú y preguntas obligatorias. Guarda y publica en un canal visible. Verifica con un miembro normal que no pueda ver los tickets de otras personas.
+
+En comportamiento y protección se configuran cuotas, horarios, espera y cierre o borrado automático. Los mensajes del sistema personalizan apertura y cierre. Los registros y transcripciones se pueden enviar al equipo cuando estén disponibles. El plan gratis incluye un botón y un ticket abierto por miembro. Si la categoría se llena, se avisa al miembro o se usa una categoría adicional según el ajuste. Consulta los [permisos](permissions.md) y las [variables](message-variables.md).

@@ -4,7 +4,7 @@ import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import { translate } from '@docusaurus/Translate';
 import {
-  ArrowRight, ArrowUpRight, Bot, Crown, LifeBuoy, MessagesSquare, Search, Shield, Ticket, Trophy,
+  ArrowRight, ArrowUpRight, Braces, Bot, CircleHelp, Crown, LifeBuoy, MessagesSquare, Search, Shield, Terminal, Ticket, Trophy,
 } from 'lucide-react';
 import styles from './index.module.css';
 
@@ -44,6 +44,24 @@ const guides = [
     description: translate({ id: 'home.guide.premium.description', message: 'Manage your server’s plan, payments, and renewal.' }),
     path: '/premium/',
     icon: Crown,
+  },
+  {
+    title: translate({ id: 'home.guide.commands.title', message: 'Command reference' }),
+    description: translate({ id: 'home.guide.commands.description', message: 'Find slash commands, required options, and examples.' }),
+    path: '/commands/',
+    icon: Terminal,
+  },
+  {
+    title: translate({ id: 'home.guide.variables.title', message: 'Message variables' }),
+    description: translate({ id: 'home.guide.variables.description', message: 'Copy variables for welcomes, tickets, alerts, and more.' }),
+    path: '/message-variables/',
+    icon: Braces,
+  },
+  {
+    title: translate({ id: 'home.guide.faq.title', message: 'Frequently asked questions' }),
+    description: translate({ id: 'home.guide.faq.description', message: 'Find answers about setup, multiple servers, and billing.' }),
+    path: '/faq/',
+    icon: CircleHelp,
   },
 ];
 

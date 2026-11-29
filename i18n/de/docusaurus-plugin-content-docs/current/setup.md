@@ -14,3 +14,11 @@ Verwende ein Discord-Konto, das Apps zum Server hinzufügen darf. Wenn jemand an
 ## Der Server wird nicht angezeigt
 
 Prüfe, ob du das richtige Discord-Konto verwendest und den Server verwalten darfst. Aktualisiere die Serverliste, wenn du den Bot bei geöffnetem Dashboard hinzugefügt hast. Unter [Berechtigungen](permissions.md) findest du Hinweise zu Kanälen und Rollen.
+
+## Vor der Einladung
+
+Verwende den Eigentümer-Account oder ein Konto, das Apps hinzufügen darf. Prüfe Server und Berechtigungen im Discord-Dialog. Der Dashboard-Zugriff richtet sich nach der Einstellung des Servers. Siehe [Bot-Einstellungen](bot-settings.md).
+
+## Erste Einrichtung
+
+Erstelle einen Testkanal und einen privaten Teamkanal. Richte ein Modul ein, speichere und prüfe es in Discord. Nutze die [Dashboard-Anleitung](dashboard.md) oder `/help`.

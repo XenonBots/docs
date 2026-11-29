@@ -24,3 +24,9 @@ Goodbye:
 ```
 
 Use `{user}` to render a Discord mention, `{userName}` for a plain name, and `{server}` for the server name. If the goodbye message is missing, check that its own toggle and destination are set and that the bot can send there.
+
+## Delivery, cards, and join roles
+
+Select **Send as DM** to greet members privately or **Send to a channel** for a public welcome. A member’s Discord privacy settings can block DMs. The goodbye message always has its own channel. In **Welcome card**, select a transparent background, image, or gradient. Enable and position the avatar, username, and text in the preview. Choose whether to send the card with the welcome message or before it, then save. For **Auto roles**, set the roles for all joins and any additional bot roles. XenonBots needs **Manage Roles** and must be above each assigned role.
+
+Test with a new join and a departure. Check the welcome and goodbye toggles and destinations separately. See [message variables](message-variables.md) for copyable templates.

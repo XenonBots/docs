@@ -14,3 +14,11 @@ Discord applies role order and channel permissions to bot actions.
 ## Check a single channel
 
 Open its permissions in Discord and inspect the XenonBots role. If the channel follows its category permissions, check the category too. Use a staff-only channel for private logs.
+
+## Diagnose permissions in order
+
+First check the bot can see the selected channel. Then check the specific action, such as Send Messages, Embed Links, Attach Files, Manage Messages, Manage Roles, or Move Members. Read the channel’s own overrides and its category if permissions are synced. For actions on members or roles, check the bot’s highest role and the target’s role order too.
+
+## Check who may run an action
+
+Permissions for the bot and for the caller are separate. Staff commands may need an allowed role in [command settings](command-settings.md). For dashboard access, check the server’s [access policy](bot-settings.md). Test with the role that should actually use the feature.

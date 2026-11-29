@@ -94,5 +94,23 @@
   },
   "theme.SearchPage.documentsFound.plurals": {
     "message": "1 belge bulundu|{count} belge bulundu"
+  },
+  "home.guide.commands.title": {
+    "message": "Komut başvuru kılavuzu"
+  },
+  "home.guide.commands.description": {
+    "message": "Eğik çizgi komutlarını, zorunlu seçenekleri ve örnekleri bulun."
+  },
+  "home.guide.variables.title": {
+    "message": "Mesaj değişkenleri"
+  },
+  "home.guide.variables.description": {
+    "message": "Karşılama, bilet ve uyarı değişkenlerini kopyalayın."
+  },
+  "home.guide.faq.title": {
+    "message": "Sık sorulan sorular"
+  },
+  "home.guide.faq.description": {
+    "message": "Kurulum, birden fazla sunucu ve ödeme sorularını yanıtlayın."
   }
 }

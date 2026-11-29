@@ -14,3 +14,11 @@ Discord applique la hiérarchie des rôles et les permissions du salon à chaque
 ## Vérifier un salon
 
 Ouvrez ses permissions dans Discord et examinez le rôle de XenonBots. Si le salon est synchronisé avec sa catégorie, vérifiez aussi cette dernière. Réservez les journaux privés aux salons d’équipe.
+
+## Diagnostiquer les droits
+
+Vérifiez d’abord que le bot voit le salon. Vérifiez ensuite la permission de l’action, par exemple envoyer, intégrer des liens, joindre des fichiers, gérer les rôles ou déplacer les membres. Consultez les exceptions du salon et la catégorie si elles sont synchronisées. Contrôlez le rang du bot pour les actions sur des membres ou rôles.
+
+## Vérifier les droits de l’utilisateur
+
+Vérifiez aussi les [rôles autorisés pour la commande](command-settings.md) et la [politique d’accès au tableau de bord](bot-settings.md). Testez avec le rôle concerné.

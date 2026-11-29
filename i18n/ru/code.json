@@ -94,5 +94,23 @@
   },
   "theme.SearchPage.documentsFound.plurals": {
     "message": "Найден {count} документ|Найдено {count} документа|Найдено {count} документов|Найдено документов: {count}"
+  },
+  "home.guide.commands.title": {
+    "message": "Справочник команд"
+  },
+  "home.guide.commands.description": {
+    "message": "Найдите команды, обязательные параметры и примеры."
+  },
+  "home.guide.variables.title": {
+    "message": "Переменные сообщений"
+  },
+  "home.guide.variables.description": {
+    "message": "Копируйте переменные для приветствий, тикетов и уведомлений."
+  },
+  "home.guide.faq.title": {
+    "message": "Частые вопросы"
+  },
+  "home.guide.faq.description": {
+    "message": "Ответы по установке, нескольким серверам и оплате."
   }
 }

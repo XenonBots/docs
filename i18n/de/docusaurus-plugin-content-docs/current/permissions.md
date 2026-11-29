@@ -14,3 +14,11 @@ Bei Bot-Aktionen gelten sowohl die Rollenreihenfolge als auch die Berechtigungen
 ## Einen Kanal prüfen
 
 Öffne seine Berechtigungen in Discord und prüfe die Rolle von XenonBots. Bei synchronisierten Kanälen kontrollierst du auch die Kategorie. Verwende für private Protokolle einen Teamkanal.
+
+## Berechtigungen prüfen
+
+Prüfe zuerst, ob der Bot den Kanal sieht. Kontrolliere dann das Recht für die Aktion, etwa Senden, Links einbetten, Dateien anhängen, Rollen verwalten oder Mitglieder verschieben. Kontrolliere Kanalüberschreibungen und die Kategorie bei Synchronisation. Prüfe bei Mitgliedern und Rollen zusätzlich die Hierarchie.
+
+## Zugriff des Benutzers prüfen
+
+Prüfe die [Befehlsrollen](command-settings.md) und die [Dashboard-Zugriffsregeln](bot-settings.md). Teste mit der vorgesehenen Rolle.

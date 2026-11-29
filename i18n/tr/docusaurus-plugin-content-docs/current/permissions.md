@@ -14,3 +14,11 @@ Discord, botun işlemlerine rol sıralamasını ve kanal izinlerini uygular.
 ## Bir kanalı kontrol etme
 
 Discord’da kanal izinlerini açıp XenonBots rolünü kontrol edin. İzinler kategoriyle eşitleniyorsa kategoriyi de kontrol edin. Özel kayıtlar için yalnızca ekibin erişebildiği bir kanal kullanın.
+
+## İzinleri sırayla denetleme
+
+Önce botun kanalı gördüğünü doğrulayın. Ardından mesaj gönderme, bağlantı yerleştirme, dosya ekleme, rol yönetme veya üye taşıma gibi işlem iznini kontrol edin. Kanal geçersiz kılmalarına ve eşzamanlıysa kategoriye bakın. Üye veya rol işlemlerinde rol sırasını kontrol edin.
+
+## İşlemi kimin yapabileceğini denetleme
+
+[Komut rollerini](command-settings.md) ve [panel erişim kurallarını](bot-settings.md) kontrol edin. Özelliği kullanacak rolle test edin.

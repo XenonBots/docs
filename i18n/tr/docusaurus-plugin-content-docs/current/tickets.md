@@ -12,3 +12,9 @@ Panel için üyelerin görebildiği bir kanal, talepler için bir Discord katego
 Örnek panel metni **Yardıma mı ihtiyacınız var? Bir destek talebi açın ve sorununuzu anlatın.**
 
 Talep oluşturulamıyorsa botun kategori izinlerini ve kategoride yeni bir kanala yer olup olmadığını kontrol edin.
+
+## Panel, yönlendirme ve destek akışı
+
+Panel metnini, açma düğmesini, Discord kategorisini ve destek rollerini ayarlayın. Premium birden fazla seçenek, açılır menü ve zorunlu sorular sunar. Kaydedip üyelere açık kanalda yayımlayın. Normal üyeyle başkalarının biletlerinin gizli olduğunu doğrulayın.
+
+Davranış ve koruma bölümünden sınırları, açılış saatlerini, bekleme süresini ve otomatik kapatma ya da silmeyi düzenleyin. Açılış ve kapanış metinleri sistem mesajlarındadır. Varsa kayıt ve dökümleri ekibe gönderin. Ücretsiz planda bir düğme ve üye başına bir açık bilet vardır. Kategori dolunca ayara göre uyarı verilir veya ek kategori kullanılır. [İzinler](permissions.md) ve [değişkenlere](message-variables.md) bakın.

@@ -12,3 +12,9 @@ Préparez un salon visible des membres pour le panneau, une catégorie pour les 
 Texte proposé **Besoin d’aide ? Ouvrez un ticket et décrivez votre demande.**
 
 Si l’ouverture échoue, vérifiez les permissions du bot et l’espace disponible dans la catégorie.
+
+## Panneau, attribution et suivi
+
+Dans le panneau, configurez le texte, le libellé du bouton, la catégorie Discord et les rôles d’équipe. Premium permet plusieurs choix, un menu déroulant et des questions obligatoires. Enregistrez, publiez dans un salon accessible et vérifiez avec un membre que le ticket reste privé.
+
+Réglez les heures, quotas, délais et actions automatiques dans les paramètres de protection. Les messages système gèrent l’ouverture et la fermeture. Envoyez les journaux et transcriptions à l’équipe lorsque l’option est disponible. L’offre gratuite propose un bouton et un ticket ouvert par membre. Si la catégorie est pleine, le bot avertit le membre ou utilise une catégorie supplémentaire selon le réglage. Voir les [droits](permissions.md) et les [variables](message-variables.md).

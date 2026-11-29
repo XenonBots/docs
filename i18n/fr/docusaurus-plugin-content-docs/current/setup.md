@@ -14,3 +14,11 @@ Utilisez un compte Discord autorisé à ajouter des applications au serveur. Si 
 ## Le serveur n’apparaît pas
 
 Vérifiez le compte Discord utilisé et vos droits de gestion du serveur. Actualisez la liste si le tableau de bord était déjà ouvert lors de l’ajout. Consultez les [permissions](permissions.md) pour vérifier les rôles et les salons.
+
+## Avant l’invitation
+
+Utilisez le compte propriétaire ou un compte autorisé à installer des applications. Vérifiez le serveur et les permissions sur l’écran Discord. L’accès à la configuration suit la politique d’accès du serveur. Voir les [paramètres du bot](bot-settings.md).
+
+## Première configuration
+
+Préparez un salon de test et un salon privé pour l’équipe. Choisissez un module, enregistrez et vérifiez le résultat dans Discord. Consultez le [guide du tableau de bord](dashboard.md) ou utilisez `/help`.

@@ -4,6 +4,13 @@ The public documentation site for XenonBots, available in seven languages.
 
 [English](https://docs.xenonbots.com/) · [العربية](https://docs.xenonbots.com/ar/) · [Français](https://docs.xenonbots.com/fr/) · [Español](https://docs.xenonbots.com/es/) · [Deutsch](https://docs.xenonbots.com/de/) · [Türkçe](https://docs.xenonbots.com/tr/) · [Русский](https://docs.xenonbots.com/ru/)
 
+## Find a guide
+
+- [Install XenonBots](https://docs.xenonbots.com/setup/) and [navigate the dashboard](https://docs.xenonbots.com/dashboard/).
+- Look up [Discord commands](https://docs.xenonbots.com/commands/), [command permissions](https://docs.xenonbots.com/command-settings/), and [message variables](https://docs.xenonbots.com/message-variables/).
+- Configure [welcomes and join roles](https://docs.xenonbots.com/welcome-goodbye/), [tickets](https://docs.xenonbots.com/tickets/), or [server protection](https://docs.xenonbots.com/automod-antinuke/).
+- Read the [FAQ](https://docs.xenonbots.com/faq/) or get help with [troubleshooting](https://docs.xenonbots.com/troubleshooting/).
+
 ## Contributing
 
 Use a pull request to improve a guide. Update English guides in `docs/` and translated guides under `i18n/` in each language’s `docusaurus-plugin-content-docs/current/` directory. Verify example values and labels against the dashboard.

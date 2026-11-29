@@ -2,9 +2,10 @@
 title: "Alertes des réseaux sociaux"
 ---
 
-1. Dans **Alertes des réseaux sociaux**, choisissez une plateforme proposée par le tableau de bord.
-2. Ajoutez ou connectez le compte source selon les instructions de la plateforme.
-3. Sélectionnez le salon Discord, vérifiez le message de notification et enregistrez.
-4. Consultez l’état de l’intégration et attendez un nouvel événement sur le compte source.
+## Alertes YouTube
 
-Si aucune alerte n’arrive, vérifiez la connexion, le bon compte source et les permissions du bot pour voir le salon et y envoyer des messages et des embeds.
+Les alertes YouTube requièrent Premium sur le serveur choisi. Ouvrez les alertes YouTube, saisissez l’URL publique de la chaîne ou son identifiant et choisissez le salon Discord. Activez et enregistrez. Les plateformes indiquées comme à venir attendent leur lancement.
+
+## Message et envoi
+
+Utilisez `{title}` et `{url}` dans le message ou les champs disponibles. Voir les [variables](message-variables.md). Pour `@everyone` ou `@here`, vérifiez la permission du bot. En cas de problème, vérifiez source, salon, accès Premium et droits, puis observez une nouvelle vidéo publique.

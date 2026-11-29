@@ -14,3 +14,11 @@ Use a Discord account with permission to add apps to the server. If someone else
 ## The server is missing
 
 Confirm you signed in with the correct Discord account and can manage the server. If you added the bot while the dashboard was open, refresh the server list. See [permissions](permissions.md) for channel and role checks.
+
+## Before inviting XenonBots
+
+Use the Discord account that owns the server or has permission to add apps. On Discord’s authorization screen, confirm the correct server and review the requested permissions. In the dashboard, owners and administrators can open server settings according to the server’s access policy. See [dashboard access](bot-settings.md).
+
+## First setup checklist
+
+Create a test channel and a private staff channel. Choose one module, save, and verify its output in Discord before adding another. Start with [dashboard navigation](dashboard.md) or try `/help` in Discord for XenonBots links.

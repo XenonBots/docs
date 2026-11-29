@@ -94,5 +94,23 @@
   },
   "theme.SearchPage.documentsFound.plurals": {
     "message": "1 documento encontrado|{count} documentos encontrados|{count} documentos encontrados"
+  },
+  "home.guide.commands.title": {
+    "message": "Referencia de comandos"
+  },
+  "home.guide.commands.description": {
+    "message": "Consulta los comandos, sus opciones y ejemplos."
+  },
+  "home.guide.variables.title": {
+    "message": "Variables de mensajes"
+  },
+  "home.guide.variables.description": {
+    "message": "Copia variables para saludos, tickets y avisos."
+  },
+  "home.guide.faq.title": {
+    "message": "Preguntas frecuentes"
+  },
+  "home.guide.faq.description": {
+    "message": "Resuelve dudas sobre instalación, servidores y facturación."
   }
 }

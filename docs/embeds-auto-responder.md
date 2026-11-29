@@ -17,3 +17,9 @@ Example reply for a help keyword:
 ```text
 Need assistance? Open a ticket in the support channel.
 ```
+
+## Publish and test a real message
+
+In the dashboard this module is called **Components V2 Messages**. Choose the destination, then edit the title, body, color, media, fields or buttons shown by the editor. Preview what Discord will receive. Save the draft separately from sending, and verify the message in the chosen channel with an appropriate member role.
+
+For an automated reply, use exact matching for a keyword such as `help`. Turn on partial matching only when you want the response to fire within a longer message. Optionally send it as a reply, add random responses, and restrict roles or channels. **Delete trigger message after responding** requires Manage Messages and runs after successful delivery. See [message variables](message-variables.md).

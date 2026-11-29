@@ -91,5 +91,23 @@
   },
   "home.guide.premium.description": {
     "message": "Verwalte Tarif, Zahlungen und Verlängerung für deinen Server."
+  },
+  "home.guide.commands.title": {
+    "message": "Befehlsreferenz"
+  },
+  "home.guide.commands.description": {
+    "message": "Finde Slash-Befehle, Pflichtfelder und Beispiele."
+  },
+  "home.guide.variables.title": {
+    "message": "Nachrichtenvariablen"
+  },
+  "home.guide.variables.description": {
+    "message": "Kopiere Variablen für Begrüßungen, Tickets und Hinweise."
+  },
+  "home.guide.faq.title": {
+    "message": "Häufige Fragen"
+  },
+  "home.guide.faq.description": {
+    "message": "Antworten zur Einrichtung, zu Servern und zur Abrechnung."
   }
 }

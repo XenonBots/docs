@@ -17,5 +17,8 @@
   },
   "sidebar.guides.category.Account and help": {
     "message": "الحساب والمساعدة"
+  },
+  "sidebar.guides.category.Commands and templates": {
+    "message": "الأوامر والقوالب"
   }
 }

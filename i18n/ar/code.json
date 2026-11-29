@@ -431,5 +431,23 @@
   },
   "home.guide.premium.description": {
     "message": "أدر خطة سيرفرك ومدفوعاته وتجديد اشتراكه."
+  },
+  "home.guide.commands.title": {
+    "message": "مرجع الأوامر"
+  },
+  "home.guide.commands.description": {
+    "message": "تعرّف على أوامر Discord والخيارات المطلوبة مع أمثلة."
+  },
+  "home.guide.variables.title": {
+    "message": "متغيرات الرسائل"
+  },
+  "home.guide.variables.description": {
+    "message": "انسخ متغيرات الترحيب والتذاكر والتنبيهات."
+  },
+  "home.guide.faq.title": {
+    "message": "الأسئلة الشائعة"
+  },
+  "home.guide.faq.description": {
+    "message": "إجابات حول التثبيت وإدارة عدة سيرفرات والفوترة."
   }
 }

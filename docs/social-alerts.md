@@ -2,11 +2,10 @@
 title: "Social alerts"
 ---
 
-Use **Social Alerts** to publish updates from a supported social platform to Discord.
+## YouTube alerts
 
-1. Choose a provider shown in your dashboard.
-2. Add or connect the source account as prompted by that provider.
-3. Select the Discord destination and review the notification message; save the integration.
-4. Check its dashboard status and wait for a new event on the source account.
+YouTube alerts require Premium on the selected server. Open **Social Alerts → YouTube Alerts**, enter the public YouTube channel URL or handle, and choose the Discord destination. Enable the alert and save. Providers marked **Coming soon** in the sidebar are awaiting release.
 
-If a notification is missing, verify the connection and source account, then check whether the bot can view the destination and send messages and embeds.
+## Message and delivery
+
+Use `{title}` and `{url}` in the message or the available formatted fields. Check [message variables](message-variables.md) for more. Choose whether to mention `@everyone` or `@here` and confirm the bot has permission for any mention. For a missing notification, check the source, destination, entitlement, and channel permissions. Check with a fresh public video from the selected source.

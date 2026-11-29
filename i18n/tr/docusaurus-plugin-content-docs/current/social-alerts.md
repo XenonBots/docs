@@ -2,9 +2,10 @@
 title: "Sosyal medya bildirimleri"
 ---
 
-1. **Sosyal medya bildirimleri** bölümünde kontrol panelinin sunduğu sağlayıcılardan birini seçin.
-2. Sağlayıcının yönlendirmesine göre kaynak hesabı ekleyin veya bağlayın.
-3. Discord hedefini seçin, bildirim metnini inceleyin ve kaydedin.
-4. Bağlantı durumunu kontrol edin ve kaynak hesapta yeni bir olay bekleyin.
+## YouTube uyarıları
 
-Bildirim gelmiyorsa bağlantıyı, kaynak hesabı ve botun hedef kanalı görüp mesaj ve gömülü mesaj gönderme izinlerini kontrol edin.
+YouTube uyarıları seçilen sunucuda Premium gerektirir. YouTube uyarılarını açıp herkese açık kanal bağlantısını veya kullanıcı adını ve Discord hedefini girin. Etkinleştirip kaydedin. Yakında olarak işaretlenen sağlayıcılar henüz yayın sırasındadır.
+
+## Mesaj ve teslimat
+
+Mesaj veya uygun alanlarda `{title}` ve `{url}` kullanın. [Mesaj değişkenlerine](message-variables.md) bakın. `@everyone` ve `@here` için botun iznini kontrol edin. Uyarı gelmezse kaynak, kanal, Premium ve kanal izinlerini doğrulayıp yeni bir herkese açık video ile kontrol edin.

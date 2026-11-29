@@ -14,3 +14,11 @@ Usa una cuenta de Discord con permiso para añadir aplicaciones al servidor. Si 
 ## No aparece el servidor
 
 Comprueba tu cuenta de Discord y tus permisos para gestionar el servidor. Actualiza la lista si ya tenías el panel abierto al añadir el bot. Consulta los [permisos](permissions.md) para revisar roles y canales.
+
+## Antes de invitar a XenonBots
+
+Usa la cuenta propietaria o una con permiso para añadir aplicaciones. Confirma el servidor y revisa los permisos en Discord. El acceso al panel depende de la política del servidor. Consulta los [ajustes del bot](bot-settings.md).
+
+## Primera configuración
+
+Prepara un canal de pruebas y otro privado para el equipo. Configura un módulo, guarda y verifica el resultado en Discord. Consulta la [guía del panel](dashboard.md) o prueba `/help`.

@@ -13,5 +13,8 @@
   },
   "sidebar.guides.category.Account and help": {
     "message": "Hesap ve yardım"
+  },
+  "sidebar.guides.category.Commands and templates": {
+    "message": "Komutlar ve şablonlar"
   }
 }

@@ -2,9 +2,10 @@
 title: "Alertas de redes sociales"
 ---
 
-1. Abre **Alertas de redes sociales** y selecciona un proveedor disponible.
-2. Añade o conecta la cuenta de origen como indique el proveedor.
-3. Elige el canal de Discord, revisa el mensaje y guarda la integración.
-4. Comprueba el estado en el panel y espera un evento nuevo en la cuenta de origen.
+## Avisos de YouTube
 
-Si falta una alerta, comprueba la conexión y la cuenta. Revisa que el bot pueda ver el canal y enviar mensajes y embeds.
+Los avisos de YouTube requieren Premium en el servidor elegido. Abre Avisos de YouTube, introduce la URL pública del canal o su identificador y elige el canal de Discord. Activa y guarda. Las plataformas marcadas Próximamente esperan su lanzamiento.
+
+## Mensaje y envío
+
+Usa `{title}` y `{url}` en el mensaje o campos disponibles. Consulta las [variables](message-variables.md). Si usas `@everyone` o `@here`, revisa el permiso del bot. Si falta el aviso, comprueba la fuente, el canal, Premium y los permisos, y espera un vídeo público nuevo.

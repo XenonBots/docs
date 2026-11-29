@@ -17,3 +17,11 @@ Open **Manage billing** to check payment history and see if automatic renewal ca
 Eligible Tebex monthly subscribers can stop monthly renewal, then choose **Switch to yearly**. The new yearly plan is charged at checkout and remaining paid monthly access is added to the server's Premium access. Tebex determines the yearly billing date.
 
 For payment or account questions, use [Discord support](https://discord.gg/hp74f9JFA4).
+
+## Check the server and payment status
+
+Confirm the server before checkout. The payment and expiry information belong to that server. After purchase, refresh **Subscriptions** and check the status. If it still shows Free, keep the Tebex receipt and check that checkout completed for the same server. Share receipts through private support.
+
+## Monthly to yearly checklist
+
+From the server’s **Subscriptions** page, open billing management and stop monthly renewal if the upgrade flow asks for it. Return and choose **Switch to yearly** if available. Review the new charge before paying. The remaining paid monthly access is carried over for eligible upgrades. Verify the new plan and expiry in the dashboard afterward. See [common questions](faq.md).

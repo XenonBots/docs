@@ -13,5 +13,8 @@
   },
   "sidebar.guides.category.Account and help": {
     "message": "Cuenta y ayuda"
+  },
+  "sidebar.guides.category.Commands and templates": {
+    "message": "Comandos y plantillas"
   }
 }

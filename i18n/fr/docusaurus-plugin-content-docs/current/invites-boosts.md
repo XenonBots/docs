@@ -2,10 +2,10 @@
 title: "Suivi des invitations et alertes de boost"
 ---
 
-## Suivi des invitations
+## Consulter les invitations Discord
 
-Activez le **suivi des invitations** et choisissez un salon de notification si nécessaire. Enregistrez et essayez une invitation nouvellement créée. Consultez les [permissions](permissions.md) si le bot ne peut pas lire les invitations.
+Ouvrez le suivi pour consulter codes, créateurs, utilisations et échéances fournis par Discord. Les totaux reflètent les invitations visibles. Activez et enregistrez les paramètres. Si la liste est vide, vérifiez le serveur, les liens actifs et les [droits du bot](permissions.md). Un lien épuisé ou expiré peut disparaître.
 
-## Alertes de boost
+## Configurer les alertes de boost
 
-Dans **Alertes de boost**, choisissez l’événement ou le seuil à surveiller et un salon de notification pour l’équipe. Vérifiez les seuils et la destination avant d’enregistrer.
+Activez les alertes de boost dans Sécurité et choisissez éventuellement un salon de secours. Le propriétaire actuel reçoit un message privé. Si Discord le refuse, le bot peut utiliser le salon avec les droits nécessaires. Une baisse à 14 peut déclencher un avertissement. Une baisse sous 14 ou la perte du niveau 3 déclenche une alerte critique. Le rétablissement est facultatif. L’aperçu est visuel. L’enregistrement observe les changements futurs.

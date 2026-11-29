@@ -14,3 +14,11 @@ Sunucuya uygulama ekleme yetkisi olan bir Discord hesabı kullanın. Uygulamalar
 ## Sunucu görünmüyor
 
 Doğru Discord hesabıyla giriş yaptığınızı ve sunucuyu yönetebildiğinizi kontrol edin. Panel açıkken botu eklediyseniz sunucu listesini yenileyin. Rolleri ve kanalları incelemek için [izinler rehberine](permissions.md) bakın.
+
+## XenonBots’u davet etmeden
+
+Sunucu sahibi veya uygulama ekleme izni olan bir hesabı kullanın. Discord ekranında sunucuyu ve izinleri gözden geçirin. Panel erişimi sunucu erişim ayarlarına bağlıdır. [Bot ayarlarına](bot-settings.md) bakın.
+
+## İlk kurulum
+
+Bir test ve bir özel ekip kanalı hazırlayın. Bir modül seçip kaydedin ve sonucu Discord’da doğrulayın. [Panel rehberini](dashboard.md) açın veya `/help` komutunu deneyin.

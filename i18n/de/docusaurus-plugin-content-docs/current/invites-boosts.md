@@ -2,10 +2,10 @@
 title: "Einladungsverfolgung und Boost-Meldungen"
 ---
 
-## Einladungsverfolgung
+## Discord-Einladungen prüfen
 
-Aktiviere die **Einladungsverfolgung** und wähle bei Bedarf einen Benachrichtigungskanal. Speichere und teste eine neu erstellte Einladung. Wenn der Bot keine Einladungen lesen kann, prüfe seine [Berechtigungen](permissions.md).
+Öffne den Einladungs-Tracker für von Discord bereitgestellte Codes, Ersteller, Nutzungen und Ablaufzeiten. Die Summen beruhen auf sichtbaren Einladungen. Aktiviere und speichere die Einstellungen. Bleibt die Liste leer, prüfe Server, aktive Links und [Berechtigungen](permissions.md). Verbrauchte oder abgelaufene Links können verschwinden.
 
-## Boost-Meldungen
+## Boost-Hinweise einrichten
 
-Wähle unter **Boost-Meldungen** das Ereignis oder den Schwellenwert aus, den du überwachen möchtest. Lege einen Benachrichtigungskanal für das Team fest und prüfe die Einstellungen vor dem Speichern.
+Aktiviere Boost-Hinweise unter Sicherheit und wähle optional einen Ausweichkanal. Der aktuelle Eigentümer erhält eine Direktnachricht. Lehnt Discord sie ab, kann der Bot mit passenden Rechten den Kanal verwenden. Ein Rückgang auf 14 kann warnen. Unter 14 oder bei Verlust von Stufe 3 wird ein kritischer Hinweis gesendet. Erholungshinweise sind optional. Die Vorschau zeigt nur den Text. Speichern überwacht künftige Änderungen.

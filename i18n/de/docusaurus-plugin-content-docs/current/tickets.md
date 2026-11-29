@@ -12,3 +12,9 @@ Bereite einen für Mitglieder sichtbaren Kanal für das Panel, eine Kategorie f�
 Textvorschlag **Brauchst du Hilfe? Öffne ein Ticket und beschreibe dein Anliegen.**
 
 Lässt sich ein Ticket nicht öffnen, prüfe die Bot-Berechtigungen und ob in der Kategorie ein weiterer Kanal erstellt werden kann.
+
+## Panel, Zuweisung und Supportablauf
+
+Konfiguriere im Ticket-Panel den Text, die Schaltfläche, Kategorie und Teamrollen. Premium bietet mehrere Auswahlmöglichkeiten, ein Menü und Pflichtfragen. Speichere und veröffentliche das Panel in einem sichtbaren Kanal. Prüfe mit einem gewöhnlichen Mitglied, dass fremde Tickets privat bleiben.
+
+Verwalte Limits, Öffnungszeiten, Wartezeiten und automatisches Schließen oder Löschen in den Schutzeinstellungen. Setze Systemnachrichten für Öffnen und Schließen. Leite Protokolle und Transkripte an das Team weiter, wenn die Optionen verfügbar sind. Der kostenlose Tarif bietet eine Schaltfläche und ein offenes Ticket je Mitglied. Bei voller Kategorie kann der Bot benachrichtigen oder eine Ausweichkategorie nutzen. Siehe [Berechtigungen](permissions.md) und [Variablen](message-variables.md).
