@@ -1,11 +1,15 @@
 const useCustomDomain = process.env.XENON_DOCS_CUSTOM_DOMAIN === '1';
+const baseUrl = useCustomDomain ? '/' : '/docs/';
 
 export default {
   title: 'XenonBots Docs',
   tagline: 'Guides for Discord server owners and staff',
   favicon: 'img/mascot.png',
   url: useCustomDomain ? 'https://docs.xenonbots.com' : 'https://xenonbots.github.io',
-  baseUrl: useCustomDomain ? '/' : '/docs/',
+  baseUrl,
+  headTags: [
+    { tagName: 'link', attributes: { rel: 'stylesheet', href: `${baseUrl}fonts/theme-fonts.css` } },
+  ],
   organizationName: 'XenonBots',
   projectName: 'docs',
   trailingSlash: true,
