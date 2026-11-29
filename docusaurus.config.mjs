@@ -20,6 +20,7 @@ export default {
         routeBasePath: '/',
         sidebarPath: './sidebars.mjs',
         editUrl: 'https://github.com/XenonBots/docs/tree/main/',
+        editLocalizedFiles: true,
       },
       blog: false,
       theme: { customCss: './site/theme.css' },
