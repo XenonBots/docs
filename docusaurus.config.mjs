@@ -38,8 +38,7 @@ export default {
       items: [
         { type: 'docSidebar', sidebarId: 'guides', position: 'left', label: 'Guides' },
         { to: '/changelog', position: 'left', label: 'Changelog' },
-        { href: 'https://xenonbots.com/dashboard', position: 'right', label: 'Dashboard' },
-        { href: 'https://discord.gg/hp74f9JFA4', position: 'right', label: 'Support' },
+        { href: 'https://xenonbots.com/dashboard', position: 'right', label: 'Dashboard', className: 'xenon-navbar-dashboard' },
       ],
     },
     footer: {
@@ -48,6 +47,10 @@ export default {
       links: [
         { title: 'XenonBots', items: [
           { label: 'Website', href: 'https://xenonbots.com/' },
+          { label: 'Premium plans', href: 'https://xenonbots.com/pricing' },
+        ] },
+        { title: 'Resources', items: [
+          { label: 'Changelog', to: '/changelog/' },
           { label: 'GitHub community', href: 'https://github.com/XenonBots/community' },
           { label: 'Discord support', href: 'https://discord.gg/hp74f9JFA4' },
         ] },

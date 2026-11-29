@@ -1,0 +1,394 @@
+.page {
+  --surface: #171c16;
+  --border: #333d2d;
+  --text: #f0f4ed;
+  --muted: #b1bbae;
+  --accent: #c5f984;
+  width: min(100% - 64px, 1240px);
+  margin-inline: auto;
+  padding-block: 42px 76px;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.14fr 1fr;
+  align-items: center;
+  min-height: 420px;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid #3a4931;
+  border-radius: 24px;
+  background: #171e15;
+}
+
+.heroCopy {
+  position: relative;
+  z-index: 1;
+  padding: 54px 0 58px 54px;
+}
+
+.hero h1 {
+  margin: 0;
+  color: var(--text);
+  font: 700 clamp(3rem, 5.4vw, 5rem) / .99 var(--xenon-display-font);
+  letter-spacing: -.07em;
+}
+
+.hero h1 span {
+  display: block;
+  color: var(--accent);
+}
+
+.heroCopy > p {
+  max-width: 360px;
+  margin: 22px 0 27px;
+  color: var(--muted);
+  font-size: 1.025rem;
+  line-height: 1.65;
+}
+
+.heroActions,
+.helpActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 11px;
+}
+
+.primaryAction,
+.secondaryAction {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  padding: 9px 15px;
+  font: 650 .875rem / 1.25 var(--ifm-font-family-base);
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.primaryAction {
+  background: var(--accent);
+  color: #131c09;
+}
+
+.primaryAction:hover {
+  background: #dcffad;
+  color: #131c09;
+  text-decoration: none;
+}
+
+.secondaryAction {
+  background: #20291b;
+  border-color: #41513a;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.secondaryAction:hover {
+  border-color: #879e74;
+  background: #283423;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.heroVisual {
+  position: absolute;
+  z-index: 0;
+  inset: 0 0 0 auto;
+  width: 51%;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 58% 52%, #3a5325 1%, #25351d 38%, #171e1500 72%);
+}
+
+.heroGrid {
+  position: absolute;
+  inset: 0;
+  opacity: .55;
+  background-image: radial-gradient(circle, #8eb96680 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse at 63% 52%, #000 13%, transparent 74%);
+}
+
+.ringInner,
+.ringOuter {
+  position: absolute;
+  inset: 50% auto auto 57%;
+  aspect-ratio: 1;
+  border: 1px solid #a6d78535;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.ringOuter {
+  width: min(77%, 415px);
+}
+
+.ringInner {
+  width: min(62%, 328px);
+  border-style: dashed;
+  opacity: .75;
+}
+
+.heroVisual img {
+  position: absolute;
+  inset: 50% auto auto 57%;
+  display: block;
+  width: min(62%, 356px);
+  height: auto;
+  transform: translate(-50%, -51%) rotate(-7deg);
+  filter: drop-shadow(0 22px 15px #0d110aba);
+}
+
+.guideSection {
+  padding-top: 47px;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.sectionHeader h2,
+.help h2 {
+  margin: 0;
+  color: var(--text);
+  font: 700 1.9rem / 1.2 var(--xenon-display-font);
+  letter-spacing: -.04em;
+}
+
+.sectionLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--accent);
+  font-size: .875rem;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
+.sectionLink:hover {
+  color: #dcffad;
+}
+
+.guideGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guideGrid li {
+  display: flex;
+}
+
+.guideCard {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  padding: 20px 21px 21px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.guideCard:hover {
+  border-color: #69a24a;
+  background: #1e271a;
+  text-decoration: none;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cardIcon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border: 1px solid #415439;
+  border-radius: 9px;
+  background: #25321f;
+  color: var(--accent);
+}
+
+.cardArrow {
+  color: #adbaa8;
+  transition: color 160ms ease, transform 160ms ease;
+}
+
+.guideCard:hover .cardArrow {
+  color: var(--accent);
+  transform: translateX(3px);
+}
+
+.guideCard h3 {
+  margin: 13px 0 4px;
+  color: var(--text);
+  font: 700 1.2rem / 1.25 var(--xenon-display-font);
+  letter-spacing: -.025em;
+}
+
+.guideCard p,
+.help p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .875rem;
+  line-height: 1.55;
+}
+
+.help {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  margin-top: 34px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 21px;
+  background: #151a14;
+}
+
+.helpCopy {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.help h2 {
+  margin-bottom: 3px;
+  font-size: 1.23rem;
+}
+
+.helpActions {
+  gap: 17px;
+}
+
+.helpActions .secondaryAction {
+  min-height: 40px;
+}
+
+@media (max-width: 996px) {
+  .page {
+    width: min(100% - 40px, 1240px);
+    padding-block: 28px 56px;
+  }
+
+  .hero {
+    min-height: 345px;
+  }
+
+  .heroCopy {
+    padding: 40px 0 43px 33px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.85rem, 6.5vw, 4rem);
+  }
+
+  .guideGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: calc(100% - 28px);
+    padding-block: 16px 42px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    border-radius: 17px;
+  }
+
+  .heroCopy {
+    padding: 25px 19px 0;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.25rem, 9vw, 3.6rem);
+    letter-spacing: -.065em;
+  }
+
+  .heroCopy > p {
+    margin-block: 14px 17px;
+    font-size: .95rem;
+  }
+
+  .heroVisual {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: 162px;
+    margin-top: 5px;
+  }
+
+  .heroVisual img,
+  .ringInner,
+  .ringOuter {
+    left: 52%;
+  }
+
+  .heroVisual img {
+    width: 147px;
+  }
+
+  .ringOuter {
+    width: 188px;
+  }
+
+  .ringInner {
+    width: 149px;
+  }
+
+  .guideSection {
+    padding-top: 31px;
+  }
+
+  .sectionHeader h2 {
+    font-size: 1.48rem;
+  }
+
+  .guideGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .guideCard {
+    padding: 16px;
+  }
+
+  .help {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 24px;
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .primaryAction,
+  .secondaryAction,
+  .guideCard,
+  .cardArrow {
+    transition: none;
+  }
+}
