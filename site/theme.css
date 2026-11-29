@@ -17,7 +17,6 @@
 }
 .navbar__logo img { object-fit: contain; }
 .markdown h1 { letter-spacing: -.025em; }
-[dir='rtl'] .markdown h1 { letter-spacing: normal; }
 .markdown a { text-underline-offset: .2em; }
 .markdown img[alt='XenonBots'] {
   width: min(280px, 85%);
@@ -28,4 +27,3 @@
   border: 1px solid #3c533d;
   border-radius: .5rem;
 }
-[dir='rtl'] .markdown kbd, [dir='rtl'] .markdown code { unicode-bidi: isolate; }

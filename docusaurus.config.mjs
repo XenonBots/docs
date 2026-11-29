@@ -9,18 +9,12 @@ export default {
   trailingSlash: true,
   onBrokenLinks: 'throw',
   markdown: { hooks: { onBrokenMarkdownLinks: 'throw' } },
-  i18n: {
-    defaultLocale: 'en',
-    locales: ['en', 'ar'],
-    localeConfigs: { en: { label: 'English' }, ar: { label: 'العربية', direction: 'rtl' } },
-  },
   presets: [
     ['classic', {
       docs: {
         routeBasePath: '/',
         sidebarPath: './sidebars.mjs',
         editUrl: 'https://github.com/XenonBots/docs/tree/main/',
-        editLocalizedFiles: true,
       },
       blog: false,
       theme: { customCss: './site/theme.css' },
@@ -31,7 +25,7 @@ export default {
       hashed: true,
       indexBlog: false,
       docsRouteBasePath: '/',
-      language: ['en', 'ar'],
+      language: 'en',
     }],
   ],
   themeConfig: {
@@ -42,7 +36,6 @@ export default {
       items: [
         { type: 'docSidebar', sidebarId: 'guides', position: 'left', label: 'Guides' },
         { to: '/changelog', position: 'left', label: 'Changelog' },
-        { type: 'localeDropdown', position: 'right' },
         { href: 'https://xenonbots.com/dashboard', position: 'right', label: 'Dashboard' },
         { href: 'https://discord.gg/hp74f9JFA4', position: 'right', label: 'Support' },
       ],
