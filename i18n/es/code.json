@@ -112,5 +112,8 @@
   },
   "home.guide.faq.description": {
     "message": "Resuelve dudas sobre instalación, servidores y facturación."
+  },
+  "guide.image.zoom": {
+    "message": "Abrir imagen a tamaño completo"
   }
 }

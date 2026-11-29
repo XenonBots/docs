@@ -2,17 +2,31 @@
 title: "AutoMod ve Anti-Nuke"
 ---
 
-İstenmeyen mesajlar için **AutoMod**, sunucunun birçok bölümünü etkileyebilecek yönetim işlemleri için **Anti-Nuke** kullanın.
+import GuideImage from '@site/src/components/GuideImage';
 
-## AutoMod’u ayarlama
+Mesajlar için AutoMod, yönetim işlemleri için sunucu koruması kullanın.
 
-İlgili kuralları, uygulanacak işlemleri ve istisnaları belirleyin. Kaydedin ve ekibe ayrılmış bir kanalda deneyin. Bir kanal veya rol beklenmedik şekilde atlanıyorsa istisnaları inceleyin.
+## 1. Bir AutoMod kuralı ayarlayın
 
-## Anti-Nuke’u ayarlama
+Güvenlikte AutoMod’u etkinleştirip bir kural seçin. İşlemi düzenleyin ve kaydedin.
 
-Kuralları, ekip ve bot istisnalarını ve belirlenen tepkiyi inceleyin. Ekibin inceleyebileceği olaylarla başlayın. Botun rol ve izinlerini etkinleştirdiğiniz işlemlere uygun tutun.
+<GuideImage name="automod-rules" alt={"Anahtar kuralı açar. Düzenle düğmesi ayarları gösterir."}>
+  Anahtar kuralı açar. Düzenle düğmesi ayarları gösterir.
+</GuideImage>
 
-Ekibin olayları incelemesi için [kayıtları](logs.md) kullanın. Kayıt oluştuğu hâlde işlem uygulanmıyorsa [izinleri](permissions.md) kontrol edin.
+## 2. Sonucu kontrol edin
+
+Gerekirse uyarı kanalı seçin. Kurala tabi bir rolle test edin.
+
+## 3. Sunucu korumasını ayarlayın
+
+Koruma sayfasında gereken kuralları etkinleştirin. Denetim kaydı ve işlem izinlerini kontrol edin.
+
+:::note Sonraki adım
+
+Bkz. [kayıtlar](logs.md) ve [sunucu botları](server-bots.md).
+
+:::
 
 ## Kurallar, uyarılar ve planlar
 

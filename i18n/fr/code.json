@@ -112,5 +112,8 @@
   },
   "home.guide.faq.description": {
     "message": "Trouvez de l’aide sur l’installation, les serveurs et la facturation."
+  },
+  "guide.image.zoom": {
+    "message": "Ouvrir l’image en grand"
   }
 }

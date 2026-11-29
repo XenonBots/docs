@@ -2,12 +2,31 @@
 title: "Enviar registros de eventos al equipo"
 ---
 
-1. Crea un canal privado del equipo como `#staff-logs`.
-2. Abre **Registros** en el panel y activa los tipos de evento deseados.
-3. Elige el destino de cada grupo o evento y guarda.
-4. Prueba un evento habitual, por ejemplo una edición de mensaje en un canal de pruebas, si activaste ese tipo de evento.
+import GuideImage from '@site/src/components/GuideImage';
 
-En servidores grandes puedes separar los registros de moderación de los de miembros. Si falta un evento, revisa su ajuste y los [permisos](permissions.md) del canal de destino.
+Envía los eventos útiles a un canal de equipo privado.
+
+## 1. Preparar el canal
+
+Crea `#staff-logs` y permite al bot ver el canal, enviar mensajes e insertar enlaces.
+
+## 2. Elegir eventos
+
+Abre Registros en Seguridad y activa los eventos que quieras. Selecciona el canal de cada evento.
+
+<GuideImage name="logs-events" alt={"Cada evento tiene su interruptor y canal. El ejemplo activa el registro de baneos."}>
+  Cada evento tiene su interruptor y canal. El ejemplo activa el registro de baneos.
+</GuideImage>
+
+## 3. Guardar y probar
+
+Activa el registro de ediciones y edita un mensaje de prueba. Comprueba `#staff-logs`.
+
+:::tip Resultado esperado
+
+Si no aparece, revisa el evento, el canal y los permisos.
+
+:::
 
 ## Elegir eventos y comprobar la entrega
 

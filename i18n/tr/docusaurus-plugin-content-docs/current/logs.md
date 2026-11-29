@@ -2,12 +2,31 @@
 title: "Olay kayıtlarını ekibe gönderme"
 ---
 
-1. `#staff-logs` gibi ekibe özel bir kanal açın.
-2. Kontrol panelinde **Kayıtlar** bölümünü açın ve gerekli olay türlerini etkinleştirin.
-3. Her olay veya grup için hedef kanal belirleyin ve kaydedin.
-4. Etkinleştirdiğiniz tür için bir test kanalında mesaj düzenleme gibi sıradan bir olay oluşturun.
+import GuideImage from '@site/src/components/GuideImage';
 
-Büyük sunucularda moderasyon ve üye olaylarını ayrı kanallara gönderebilirsiniz. Bir kayıt gelmiyorsa olayın ayarını ve hedef kanalın [izinlerini](permissions.md) kontrol edin.
+Önemli olayları özel ekip kanalına gönderin.
+
+## 1. Kanalı hazırlayın
+
+`#staff-logs` oluşturup bota kanalı görme, mesaj gönderme ve bağlantı yerleştirme izinlerini verin.
+
+## 2. Olayları seçin
+
+Güvenlikte Kayıtları açın. İstediğiniz olayları etkinleştirip her biri için kanal seçin.
+
+<GuideImage name="logs-events" alt={"Her olayın anahtarı ve hedefi ayrıdır. Örnekte üye yasaklama kaydı açık."}>
+  Her olayın anahtarı ve hedefi ayrıdır. Örnekte üye yasaklama kaydı açık.
+</GuideImage>
+
+## 3. Kaydedip deneyin
+
+Mesaj düzenleme kaydını açıp test mesajını düzenleyin. `#staff-logs` kanalını kontrol edin.
+
+:::tip Beklenen sonuç
+
+Kayıt gelmezse olay, kanal ve izinlere bakın.
+
+:::
 
 ## Olay seçme ve teslimatı denetleme
 

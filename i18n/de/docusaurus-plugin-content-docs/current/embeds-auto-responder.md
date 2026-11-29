@@ -2,17 +2,35 @@
 title: "Embeds und automatische Antworten"
 ---
 
-## Ein Embed erstellen
+import GuideImage from '@site/src/components/GuideImage';
 
-Erstelle unter **Embed-Nachrichten** eine Nachricht mit Titel und Beschreibung und prüfe die Vorschau. Wähle vor dem Senden einen Kanal aus. In einem Testkanal kannst du das Ergebnis prüfen.
+Antworte automatisch auf wiederkehrende Fragen oder veröffentliche formatierte Nachrichten.
 
-## Eine automatische Antwort erstellen
+## 1. Auto-Antworten öffnen
 
-Lege unter **Automatische Antworten** eine Regel mit Auslöser und Antwort an. Wähle die gewünschte Textübereinstimmung und verfügbare Kanalbeschränkungen. Speichere und teste sowohl den Auslöser als auch eine gewöhnliche Nachricht.
+Aktiviere den Bereich und füge eine Antwort hinzu.
 
-~~~text
-Brauchst du Hilfe? Öffne ein Ticket im Support-Kanal.
-~~~
+## 2. Auslöser und Antwort eintragen
+
+Verwende `help` als Auslöser, schreibe die Antwort und nutze eine exakte Übereinstimmung in einem Testkanal.
+
+```text
+Brauchst du Hilfe? Öffne ein Ticket in #support.
+```
+
+<GuideImage name="auto-reply" alt={"Das Mitglied schreibt den Auslöser. XenonBots sendet die Antwort."}>
+  Das Mitglied schreibt den Auslöser. XenonBots sendet die Antwort.
+</GuideImage>
+
+## 3. Speichern und testen
+
+Speichere und schreibe `help` in den erlaubten Kanal.
+
+:::note Nächste Schritte
+
+Für einen dauerhaften Hinweis öffne Components V2 Messages. Wähle den Kanal, schreibe den Text, prüfe die Vorschau und sende ihn.
+
+:::
 
 ## Nachricht veröffentlichen und testen
 

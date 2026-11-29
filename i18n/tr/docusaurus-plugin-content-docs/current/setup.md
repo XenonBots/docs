@@ -2,23 +2,36 @@
 title: "XenonBots’u sunucuya ekleme"
 ---
 
-Sunucuya uygulama ekleme yetkisi olan bir Discord hesabı kullanın. Uygulamaları başka biri yönetiyorsa botu yetkilendirmesini isteyin.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. [XenonBots web sitesini](https://xenonbots.com/tr) açın ve **Discord’a ekle** seçeneğini kullanın.
-2. Discord’da sunucunuzu seçin, istenen izinleri inceleyin ve botu yetkilendirin.
-3. [Kontrol panelinde](https://xenonbots.com/tr/dashboard) oturum açıp aynı sunucuyu seçin.
-4. [Karşılama ve veda](welcome-goodbye.md) ya da [destek talepleri](tickets.md) ile başlayın. Ayarları kaydedin ve sonucu Discord’da kontrol edin.
+XenonBots’u ilk kez ekliyorsanız buradan başlayın.
 
-![XenonBots ana sayfasında botu ekleme ve kontrol panelini açma düğmeleri](/img/setup-en.jpg)
+## 1. Botu ekleyin
+
+[XenonBots](https://xenonbots.com/tr) sitesinde **Add Xenon to Discord** seçeneğine tıklayın.
+
+<GuideImage source="/img/setup-en.jpg" alt={"Yeşil düğme Discord yetkilendirme ekranını açar."}>
+  Yeşil düğme Discord yetkilendirme ekranını açar.
+</GuideImage>
+
+## 2. Discord’da onaylayın
+
+Sunucuyu seçin, izinleri gözden geçirin ve uygulama ekleyebilen bir hesapla yetkilendirin.
+
+## 3. Panelde aynı sunucuyu açın
+
+[Kontrol paneline](https://xenonbots.com/tr/dashboard) Discord ile giriş yapın ve XenonBots’un bulunduğu sunucuyu listeden açın.
+
+<GuideImage name="select-server" alt={"Nova Community örnek sunucudur."}>
+  Nova Community örnek sunucudur.
+</GuideImage>
+
+:::tip Beklenen sonuç
+
+Sunucu paneli açılır. [Karşılama mesajı](welcome-goodbye.md) veya [bilet paneli](tickets.md) oluşturabilirsiniz.
+
+:::
 
 ## Sunucu görünmüyor
 
 Doğru Discord hesabıyla giriş yaptığınızı ve sunucuyu yönetebildiğinizi kontrol edin. Panel açıkken botu eklediyseniz sunucu listesini yenileyin. Rolleri ve kanalları incelemek için [izinler rehberine](permissions.md) bakın.
-
-## XenonBots’u davet etmeden
-
-Sunucu sahibi veya uygulama ekleme izni olan bir hesabı kullanın. Discord ekranında sunucuyu ve izinleri gözden geçirin. Panel erişimi sunucu erişim ayarlarına bağlıdır. [Bot ayarlarına](bot-settings.md) bakın.
-
-## İlk kurulum
-
-Bir test ve bir özel ekip kanalı hazırlayın. Bir modül seçip kaydedin ve sonucu Discord’da doğrulayın. [Panel rehberini](dashboard.md) açın veya `/help` komutunu deneyin.

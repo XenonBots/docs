@@ -3,16 +3,36 @@ title: "Navegar por el panel"
 description: "Usa el panel de XenonBots para configurar cada servidor por separado."
 ---
 
-Usa el [panel de XenonBots](https://xenonbots.com/es/dashboard) para configurar cada servidor por separado.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Elegir servidor
+Pasa de la lista de servidores a tu primer ajuste.
 
-Inicia sesión con Discord y elige el servidor. Comprueba su nombre en la cabecera antes de cambiar sus ajustes.
+## 1. Elegir servidor
 
-## Configurar un módulo
+En el [panel](https://xenonbots.com/es/dashboard), abre un servidor con XenonBots.
 
-Abre la vista general o elige un módulo en el menú lateral. Actívalo, configura el canal o los roles y guarda. Algunos mensajes se publican en Discord con una acción aparte.
+<GuideImage name="select-server" alt={"Abre tu servidor desde la lista de ejemplo."}>
+  Abre tu servidor desde la lista de ejemplo.
+</GuideImage>
 
-## Compartir el acceso
+## 2. Abrir el módulo
 
-Si un administrador no puede abrir el servidor, pide al propietario que revise los [ajustes del bot](bot-settings.md). Si falta el bot, sigue la [guía de instalación](setup.md).
+Comprueba el servidor actual y elige el módulo en el menú lateral. En el móvil, abre primero el menú.
+
+<GuideImage name="dashboard-menu" alt={"El marco señala la bienvenida en el ejemplo."}>
+  El marco señala la bienvenida en el ejemplo.
+</GuideImage>
+
+## 3. Guardar
+
+Tras editar, guarda con la barra que aparece y comprueba el resultado en Discord.
+
+<GuideImage name="save-changes" alt={"La barra aparece al modificar un ajuste."}>
+  La barra aparece al modificar un ajuste.
+</GuideImage>
+
+:::tip Resultado esperado
+
+Para cambiar de servidor, vuelve a la lista. Consulta los [ajustes del bot](bot-settings.md) si no puedes entrar.
+
+:::

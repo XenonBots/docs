@@ -2,15 +2,31 @@
 title: "Seviyeler ve çekilişler"
 ---
 
-## Seviyeler ve rol ödülleri
+import GuideImage from '@site/src/components/GuideImage';
 
-Seviye ayarları, yazı ve sesten otomatik XP ve seviye ödül rolleri sunucuda Premium gerektirir.
+Etkin üyeleri ödüllendirin veya panelde çekiliş düzenleyin.
 
-**Seviyeler** bölümünde XP ayarlarını ve hariç tutulan kanalları inceleyin. Belirli bir seviye için ödül rolü ekleyip kaydedin. Botun rolü yönetebildiğinden emin olmak için [rol sıralamasına](permissions.md) bakın.
+## 1. XP kazanımını ayarlayın
 
-## Çekilişler
+Premium ile seviyeleri açın ve modülü etkinleştirin. Metin veya ses etkinliği ve bildirim kanalı seçin.
 
-**Çekilişler** bölümünde ödülü, hedef kanalı, bitiş saatini ve kazanan sayısını belirleyin. Katılım şartlarını kontrol edip yayınlayın ve üyelerin mesajı gördüğünden emin olun. Zamanlanmış çekilişlerde kayıt sonrasında saati tekrar kontrol edin.
+## 2. Rol ödülü ekleyin
+
+Ödüllerden seviye ve rol seçin. Botu rolün üstüne alıp kaydedin ve `/rank` ile kontrol edin.
+
+<GuideImage name="level-reward" alt={"Ödül, seviyeyi Discord rolüne bağlar."}>
+  Ödül, seviyeyi Discord rolüne bağlar.
+</GuideImage>
+
+## 3. Çekiliş oluşturun
+
+Ödül, kanal ve süre girip çekiliş oluşturun. Listeden durumunu doğrulayın.
+
+:::note Sonraki adım
+
+Özel kanalda mesajı ve katılma düğmesini deneyin.
+
+:::
 
 ## XP ödülleri ve çekiliş akışı
 

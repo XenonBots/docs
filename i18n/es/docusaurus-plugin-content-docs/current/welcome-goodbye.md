@@ -2,24 +2,51 @@
 title: "Mensajes de bienvenida y despedida"
 ---
 
-Envía un mensaje a un canal de Discord cuando alguien se une al servidor o sale de él.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Abre **Bienvenida y despedida** en tu servidor y activa el módulo.
-2. Activa el **mensaje de bienvenida**, elige enviarlo a un canal y selecciona el destino.
-3. Activa el **mensaje de despedida** y selecciona su canal y su propio texto.
-4. Pulsa **Guardar cambios**.
+Envía un mensaje de Discord cuando alguien se una o salga.
 
-## Ejemplos para copiar
+## 1. Abrir el módulo
 
-~~~text
-¡Hola, {user}! Te damos la bienvenida a {server}. 👋
-~~~
+Selecciona el servidor y abre Bienvenida y despedida. Activa el interruptor superior.
 
-~~~text
+<GuideImage name="dashboard-menu" alt={"Abre el módulo marcado."}>
+  Abre el módulo marcado.
+</GuideImage>
+
+## 2. Configurar la bienvenida
+
+Activa el mensaje de bienvenida. Pega el ejemplo, elige el envío a un canal y selecciona `#welcome` o tu canal.
+
+```text
+¡Hola {user}! Te damos la bienvenida a {server}. 👋
+```
+
+<GuideImage name="welcome-message" alt={"El selector inferior elige el canal de bienvenida."}>
+  El selector inferior elige el canal de bienvenida.
+</GuideImage>
+
+## 3. Configurar la despedida
+
+Activa la despedida, escribe el texto y elige `#goodbye` o tu canal.
+
+```text
 {userName} ha salido del servidor. ¡Hasta pronto!
-~~~
+```
 
-`{user}` muestra una mención en Discord, `{userName}` un nombre sin mención y `{server}` el nombre del servidor. Si no se publica la despedida, comprueba su interruptor, el canal de destino y los permisos de envío del bot.
+<GuideImage name="goodbye-message" alt={"La despedida tiene su propio interruptor y canal."}>
+  La despedida tiene su propio interruptor y canal.
+</GuideImage>
+
+## 4. Guardar y comprobar
+
+Guarda. Una entrada o salida nueva debe enviar el mensaje a su canal.
+
+:::tip Resultado esperado
+
+Usa `{user}` para mencionar y `{userName}` para mostrar el nombre. Consulta las [variables](message-variables.md).
+
+:::
 
 ## Entrega, tarjeta y roles de incorporación
 

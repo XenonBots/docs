@@ -2,12 +2,31 @@
 title: "Ereignisprotokolle an das Team senden"
 ---
 
-1. Erstelle einen privaten Teamkanal wie `#staff-logs`.
-2. Öffne **Protokolle** und aktiviere die gewünschten Ereignistypen.
-3. Lege für jede Gruppe oder jedes Ereignis den Zielkanal fest und speichere.
-4. Löse ein gewöhnliches Testereignis aus, etwa eine Nachrichtenbearbeitung in einem Testkanal, sofern der Ereignistyp aktiv ist.
+import GuideImage from '@site/src/components/GuideImage';
 
-Auf großen Servern kannst du Moderations- und Mitgliederereignisse getrennt protokollieren. Fehlt ein Ereignis, prüfe seine Einstellungen und die [Berechtigungen](permissions.md) des Zielkanals.
+Leite wichtige Ereignisse an einen privaten Teamkanal weiter.
+
+## 1. Kanal vorbereiten
+
+Erstelle `#staff-logs` und erlaube dem Bot, den Kanal zu sehen, Nachrichten zu senden und Links einzubetten.
+
+## 2. Ereignisse wählen
+
+Öffne die Logs unter Sicherheit. Aktiviere Logs und wähle Ereignisse und Zielkanal.
+
+<GuideImage name="logs-events" alt={"Jedes Ereignis hat einen Schalter und einen Zielkanal. Hier ist der Bann-Log aktiv."}>
+  Jedes Ereignis hat einen Schalter und einen Zielkanal. Hier ist der Bann-Log aktiv.
+</GuideImage>
+
+## 3. Speichern und testen
+
+Aktiviere Nachrichtenbearbeitungen und bearbeite eine Testnachricht. Prüfe `#staff-logs`.
+
+:::tip Erwartetes Ergebnis
+
+Fehlt der Eintrag, prüfe Ereignis, Kanal und Berechtigungen.
+
+:::
 
 ## Ereignisse auswählen und Zustellung prüfen
 

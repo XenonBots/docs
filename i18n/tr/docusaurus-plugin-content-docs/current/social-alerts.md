@@ -2,9 +2,31 @@
 title: "Sosyal medya bildirimleri"
 ---
 
-## YouTube uyarıları
+import GuideImage from '@site/src/components/GuideImage';
 
-YouTube uyarıları seçilen sunucuda Premium gerektirir. YouTube uyarılarını açıp herkese açık kanal bağlantısını veya kullanıcı adını ve Discord hedefini girin. Etkinleştirip kaydedin. Yakında olarak işaretlenen sağlayıcılar henüz yayın sırasındadır.
+Yeni herkese açık YouTube videolarını Discord’a duyurun. Premium gereklidir.
+
+## 1. YouTube uyarılarını açın
+
+Sunucuyu seçip YouTube uyarılarını açın.
+
+## 2. Kaynak ve hedef seçin
+
+Herkese açık kanal adresini veya kullanıcı adını girin. Hedef olarak `#video-alerts` seçip uyarıyı açın.
+
+<GuideImage name="youtube-alert" alt={"Kaynak YouTube'da, uyarı kanalı Discord’dadır."}>
+  Kaynak YouTube'da, uyarı kanalı Discord’dadır.
+</GuideImage>
+
+## 3. Kaydedip doğrulayın
+
+`{title}` ve `{url}` kullanın. Kaydedip sıradaki herkese açık videoyu bekleyin.
+
+:::note Sonraki adım
+
+Yakında işaretli sağlayıcılar henüz yayın sırasındadır. [Değişkenlere](message-variables.md) bakın.
+
+:::
 
 ## Mesaj ve teslimat
 

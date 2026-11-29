@@ -3,16 +3,36 @@ title: "Kontrol panelinde gezinme"
 description: "XenonBots kontrol panelinde her sunucuyu ayrı ayrı yapılandırın."
 ---
 
-[XenonBots kontrol panelinde](https://xenonbots.com/tr/dashboard) her sunucuyu ayrı ayrı yapılandırın.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Sunucu seçme
+Sunucu listesinden ilk ayarınıza üç adımda gidin.
 
-Discord ile giriş yapıp sunucuyu seçin. Ayarları değiştirmeden önce üst kısımdaki sunucu adını kontrol edin.
+## 1. Sunucuyu seçin
 
-## Modül yapılandırma
+[Panelden](https://xenonbots.com/tr/dashboard) XenonBots’un bulunduğu sunucuyu açın.
 
-Genel bakışı açın veya kenar çubuğundan bir modül seçin. Modülü etkinleştirin, kanal ve rolleri ayarlayın, ardından kaydedin. Bazı mesajları ayrıca Discord’a yayımlamanız gerekir.
+<GuideImage name="select-server" alt={"Örnekteki listeden kendi sunucunuzu açın."}>
+  Örnekteki listeden kendi sunucunuzu açın.
+</GuideImage>
 
-## Erişim paylaşma
+## 2. Modülü açın
 
-Bir yönetici sunucuyu açamıyorsa sahibinden [bot ayarlarını](bot-settings.md) kontrol etmesini isteyin. Bot yoksa [kurulum rehberini](setup.md) izleyin.
+Geçerli sunucuyu kontrol edin ve kenar menüden modülü seçin. Telefonda önce menüyü açın.
+
+<GuideImage name="dashboard-menu" alt={"Çerçeve örnekteki karşılama modülünü işaretler."}>
+  Çerçeve örnekteki karşılama modülünü işaretler.
+</GuideImage>
+
+## 3. Ayarı kaydedin
+
+Düzenlemeden sonra görünen çubukta kaydedin ve sonucu Discord’da kontrol edin.
+
+<GuideImage name="save-changes" alt={"Ayarı değiştirince kaydetme çubuğu görünür."}>
+  Ayarı değiştirince kaydetme çubuğu görünür.
+</GuideImage>
+
+:::tip Beklenen sonuç
+
+Sunucuyu değiştirmek için listeye dönün. Erişim sorunlarında [bot ayarlarına](bot-settings.md) bakın.
+
+:::

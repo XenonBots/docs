@@ -2,19 +2,32 @@
 title: "Ein Ticket-Panel einrichten"
 ---
 
-Bereite einen für Mitglieder sichtbaren Kanal für das Panel, eine Kategorie für Tickets und eine Support-Rolle vor.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Öffne **Tickets** und aktiviere das System.
-2. Wähle unter den Einstellungen Kategorie und Teamrolle aus. Prüfe, wer neue Tickets sehen darf.
-3. Lege unter **Panel** den Kanal, die Nachricht und den Schaltflächentext fest. Speichere und veröffentliche das Panel.
-4. Öffne ein Ticket in Discord und prüfe, ob das Team es sehen kann. Schließe es und prüfe den Zielkanal, wenn du Protokolle aktiviert hast.
+Gib Mitgliedern eine Schaltfläche zum Öffnen eines privaten Supportkanals.
 
-Textvorschlag **Brauchst du Hilfe? Öffne ein Ticket und beschreibe dein Anliegen.**
+## 1. Kanal, Kategorie und Rolle vorbereiten
 
-Lässt sich ein Ticket nicht öffnen, prüfe die Bot-Berechtigungen und ob in der Kategorie ein weiterer Kanal erstellt werden kann.
+Erstelle `#support` für das Panel, eine Ticket-Kategorie und eine Supportrolle. Erlaube dem Bot, Kanäle in der Kategorie zu verwalten.
+
+## 2. Ticket-Panel einrichten
+
+Öffne Tickets, aktiviere das Modul und wähle `#support` als Panel-Kanal. Lege Schaltfläche, Kategorie und Teamrollen fest. Prüfe die Vorschau.
+
+<GuideImage name="ticket-panel" alt={"Der Panel-Kanal zeigt die Schaltfläche. Die Kategorie enthält neue private Tickets."}>
+  Der Panel-Kanal zeigt die Schaltfläche. Die Kategorie enthält neue private Tickets.
+</GuideImage>
+
+## 3. Speichern und testen
+
+Speichere, um das Panel zu senden oder zu aktualisieren. Öffne in Discord `#support`, teste die Schaltfläche und prüfe, ob das Team antworten kann.
+
+:::tip Erwartetes Ergebnis
+
+Das Panel ist in `#support` sichtbar. Jeder Ticket-Kanal ist für den Ersteller und das zugewiesene Team bestimmt.
+
+:::
 
 ## Panel, Zuweisung und Supportablauf
-
-Konfiguriere im Ticket-Panel den Text, die Schaltfläche, Kategorie und Teamrollen. Premium bietet mehrere Auswahlmöglichkeiten, ein Menü und Pflichtfragen. Speichere und veröffentliche das Panel in einem sichtbaren Kanal. Prüfe mit einem gewöhnlichen Mitglied, dass fremde Tickets privat bleiben.
 
 Verwalte Limits, Öffnungszeiten, Wartezeiten und automatisches Schließen oder Löschen in den Schutzeinstellungen. Setze Systemnachrichten für Öffnen und Schließen. Leite Protokolle und Transkripte an das Team weiter, wenn die Optionen verfügbar sind. Der kostenlose Tarif bietet eine Schaltfläche und ein offenes Ticket je Mitglied. Bei voller Kategorie kann der Bot benachrichtigen oder eine Ausweichkategorie nutzen. Siehe [Berechtigungen](permissions.md) und [Variablen](message-variables.md).

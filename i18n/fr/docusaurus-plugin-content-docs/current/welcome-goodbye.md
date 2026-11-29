@@ -2,24 +2,51 @@
 title: "Messages d’arrivée et de départ"
 ---
 
-Envoyez un message dans Discord quand un membre rejoint ou quitte votre serveur.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Sélectionnez le serveur, ouvrez **Accueil et départ** et activez le module.
-2. Activez le **message de bienvenue**, choisissez l’envoi dans un salon et sélectionnez sa destination.
-3. Activez le **message de départ**, puis définissez son texte et son salon séparément.
-4. Cliquez sur **Enregistrer les modifications**.
+Envoyez un message Discord à l’arrivée ou au départ d’un membre.
 
-## Exemples à copier
+## 1. Ouvrir le module
 
-~~~text
-{user}, bienvenue sur {server} ! 👋
-~~~
+Sélectionnez votre serveur, ouvrez le module d’accueil et activez l’interrupteur en haut.
 
-~~~text
+<GuideImage name="dashboard-menu" alt={"Ouvrez le module encadré."}>
+  Ouvrez le module encadré.
+</GuideImage>
+
+## 2. Régler le message d’accueil
+
+Activez le message d’accueil. Collez l’exemple, choisissez l’envoi dans un salon et sélectionnez `#welcome` ou votre salon.
+
+```text
+Salut {user}, bienvenue sur {server} ! 👋
+```
+
+<GuideImage name="welcome-message" alt={"Le sélecteur en bas choisit le salon d’accueil."}>
+  Le sélecteur en bas choisit le salon d’accueil.
+</GuideImage>
+
+## 3. Régler le message de départ
+
+Activez le message de départ, saisissez son texte et choisissez `#goodbye` ou votre salon.
+
+```text
 {userName} a quitté le serveur. À bientôt !
-~~~
+```
 
-La variable `{user}` affiche une mention Discord, `{userName}` un nom sans mention et `{server}` le nom du serveur. Si le message de départ manque, vérifiez son bouton d’activation, sa destination et les droits d’envoi du bot.
+<GuideImage name="goodbye-message" alt={"Le départ a son propre interrupteur et son propre salon."}>
+  Le départ a son propre interrupteur et son propre salon.
+</GuideImage>
+
+## 4. Enregistrer et vérifier
+
+Enregistrez. Une arrivée ou un départ doit déclencher le message dans le salon prévu.
+
+:::tip Résultat attendu
+
+Utilisez `{user}` pour la mention et `{userName}` pour le nom. Voir les [variables](message-variables.md).
+
+:::
 
 ## Envoi, carte et rôles d’arrivée
 

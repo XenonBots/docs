@@ -2,19 +2,32 @@
 title: "Configurer un panneau de tickets"
 ---
 
-Préparez un salon visible des membres pour le panneau, une catégorie pour les tickets et un rôle pour l’équipe d’assistance.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Ouvrez **Tickets** et activez le système.
-2. Dans les paramètres, choisissez la catégorie, le rôle d’équipe et les personnes autorisées à voir les nouveaux tickets.
-3. Dans **Panneau**, définissez le salon, le message et le texte du bouton. Enregistrez et publiez le panneau.
-4. Ouvrez un ticket dans Discord pour vérifier que l’équipe le voit. Fermez-le et vérifiez la destination du journal si vous l’avez activé.
+Donnez aux membres un bouton pour ouvrir un salon d’assistance privé.
 
-Texte proposé **Besoin d’aide ? Ouvrez un ticket et décrivez votre demande.**
+## 1. Préparer le salon, la catégorie et le rôle
 
-Si l’ouverture échoue, vérifiez les permissions du bot et l’espace disponible dans la catégorie.
+Créez `#support` pour le panneau, une catégorie de tickets et un rôle d’équipe. Autorisez le bot à gérer les salons de cette catégorie.
+
+## 2. Configurer le panneau
+
+Ouvrez Tickets, activez le module et sélectionnez `#support` pour le panneau. Réglez le bouton, la catégorie et les rôles d’équipe. Vérifiez l’aperçu.
+
+<GuideImage name="ticket-panel" alt={"Le salon du panneau est public. La catégorie accueille les tickets privés."}>
+  Le salon du panneau est public. La catégorie accueille les tickets privés.
+</GuideImage>
+
+## 3. Enregistrer et essayer le bouton
+
+Enregistrez pour publier ou actualiser le panneau. Dans Discord, ouvrez `#support`, essayez le bouton et vérifiez que l’équipe peut répondre.
+
+:::tip Résultat attendu
+
+Le panneau apparaît dans `#support` et chaque ticket s’ouvre pour son auteur et le personnel désigné.
+
+:::
 
 ## Panneau, attribution et suivi
-
-Dans le panneau, configurez le texte, le libellé du bouton, la catégorie Discord et les rôles d’équipe. Premium permet plusieurs choix, un menu déroulant et des questions obligatoires. Enregistrez, publiez dans un salon accessible et vérifiez avec un membre que le ticket reste privé.
 
 Réglez les heures, quotas, délais et actions automatiques dans les paramètres de protection. Les messages système gèrent l’ouverture et la fermeture. Envoyez les journaux et transcriptions à l’équipe lorsque l’option est disponible. L’offre gratuite propose un bouton et un ticket ouvert par membre. Si la catégorie est pleine, le bot avertit le membre ou utilise une catégorie supplémentaire selon le réglage. Voir les [droits](permissions.md) et les [variables](message-variables.md).

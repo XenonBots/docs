@@ -2,14 +2,31 @@
 title: "Send event logs to staff"
 ---
 
-Use **Logs** to send useful server events to channels your team can review.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Create a staff-only channel such as `#staff-logs`.
-2. Open **Logs** in your server's dashboard and enable the event types you want.
-3. Set the destination for each selected group or event and save.
-4. Trigger an ordinary test event, such as editing a message in an agreed test channel, when that type is enabled.
+Send important events to a private staff channel.
 
-For a large server, route moderation and member events to different channels. If an event is missing, check its own setting and the destination's [permissions](permissions.md).
+## 1. Set up your log channel
+
+Create `#staff-logs` and give XenonBots View Channel, Send Messages, and Embed Links.
+
+## 2. Choose what to log
+
+Open **Security → Logs**. Turn on logs, enable the events you want, and select `#staff-logs` for each one.
+
+<GuideImage name="logs-events" alt={"Each event has a switch and its own destination. The sample enables Member Banned."}>
+  Each event has a switch and its own destination. The sample enables Member Banned.
+</GuideImage>
+
+## 3. Save and check a safe event
+
+Enable a message edit event, then edit a message in a test channel. A log entry should appear in `#staff-logs`.
+
+:::tip What you should see
+
+If no log arrives, reopen the event and check its switch, channel, and permissions.
+
+:::
 
 ## Choose events and review delivery
 

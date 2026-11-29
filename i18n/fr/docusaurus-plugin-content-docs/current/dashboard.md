@@ -3,16 +3,36 @@ title: "Naviguer dans le tableau de bord"
 description: "Le tableau de bord XenonBots permet de configurer chaque serveur séparément."
 ---
 
-Le [tableau de bord XenonBots](https://xenonbots.com/fr/dashboard) permet de configurer chaque serveur séparément.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Sélectionner le serveur
+Passez de la liste des serveurs à votre premier réglage.
 
-Connectez-vous avec Discord et choisissez le serveur. Vérifiez son nom en haut de la page avant de modifier les réglages.
+## 1. Choisir le serveur
 
-## Configurer un module
+Dans le [tableau de bord](https://xenonbots.com/fr/dashboard), ouvrez un serveur avec XenonBots.
 
-Consultez l’aperçu, puis ouvrez un module dans la barre latérale. Activez-le, réglez le salon et les rôles utiles et enregistrez. Certaines interfaces doivent ensuite être publiées dans Discord.
+<GuideImage name="select-server" alt={"Ouvrez votre serveur dans la liste illustrée."}>
+  Ouvrez votre serveur dans la liste illustrée.
+</GuideImage>
 
-## Partager l’accès
+## 2. Ouvrir le module
 
-Si un administrateur ne peut pas ouvrir le serveur, demandez au propriétaire de vérifier les [paramètres du bot](bot-settings.md). Suivez le [guide d’installation](setup.md) si le bot est absent.
+Vérifiez le serveur actuel puis choisissez le module dans le menu latéral. Sur mobile, ouvrez d’abord le menu.
+
+<GuideImage name="dashboard-menu" alt={"Le cadre repère le module d’accueil dans cet exemple."}>
+  Le cadre repère le module d’accueil dans cet exemple.
+</GuideImage>
+
+## 3. Enregistrer
+
+Après un changement, enregistrez avec la barre qui apparaît, puis vérifiez dans Discord.
+
+<GuideImage name="save-changes" alt={"La barre apparaît après une modification."}>
+  La barre apparaît après une modification.
+</GuideImage>
+
+:::tip Résultat attendu
+
+La liste permet de changer de serveur. Pour l’accès, consultez les [paramètres du bot](bot-settings.md).
+
+:::

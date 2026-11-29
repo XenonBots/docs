@@ -2,15 +2,31 @@
 title: "Niveles y sorteos"
 ---
 
-## Niveles y recompensas
+import GuideImage from '@site/src/components/GuideImage';
 
-Configurar niveles, ganar XP automáticamente por texto y voz y otorgar roles de nivel requiere Premium en ese servidor.
+Premia la actividad o crea un sorteo desde el panel.
 
-En **Niveles**, revisa los ajustes de XP y las exclusiones. Añade un rol como recompensa de un nivel, guarda y comprueba que el bot puede gestionar el rol. Consulta la [jerarquía de roles](permissions.md).
+## 1. Configurar las ganancias de XP
 
-## Sorteos
+Abre Niveles con Premium, activa el módulo y elige actividad de texto o voz. Selecciona un canal de avisos.
 
-En **Sorteos**, indica el premio, el canal, la fecha y hora de finalización, el número de ganadores y las condiciones de participación. Publica y comprueba que los miembros pueden ver el mensaje. Si lo programaste, revisa la hora después de guardar.
+## 2. Añadir una recompensa
+
+Elige nivel y rol en Recompensas. Pon el bot por encima del rol, guarda y consulta `/rank`.
+
+<GuideImage name="level-reward" alt={"Cada recompensa vincula un nivel con un rol de Discord."}>
+  Cada recompensa vincula un nivel con un rol de Discord.
+</GuideImage>
+
+## 3. Crear un sorteo
+
+Indica premio, canal y duración, y crea el sorteo. Revisa su estado en la lista.
+
+:::note Siguiente paso
+
+Para probar, usa un canal privado y revisa el mensaje y el botón.
+
+:::
 
 ## Recompensas de XP y gestión de sorteos
 

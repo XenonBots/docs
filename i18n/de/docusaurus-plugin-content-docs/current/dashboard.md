@@ -3,16 +3,36 @@ title: "Das Dashboard nutzen"
 description: "Im XenonBots-Dashboard konfigurierst du jeden Server einzeln."
 ---
 
-Im [XenonBots-Dashboard](https://xenonbots.com/de/dashboard) konfigurierst du jeden Server einzeln.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Server auswählen
+Von der Serverliste zur ersten gespeicherten Einstellung.
 
-Melde dich mit Discord an und wähle den Server aus. Prüfe vor Änderungen den Servernamen in der Kopfzeile.
+## 1. Server wählen
 
-## Modul einrichten
+Öffne im [Dashboard](https://xenonbots.com/de/dashboard) einen Server mit XenonBots.
 
-Öffne die Übersicht oder wähle ein Modul in der Seitenleiste. Aktiviere es, wähle Kanal und Rollen und speichere. Manche Nachrichten müssen danach über eine eigene Aktion in Discord veröffentlicht werden.
+<GuideImage name="select-server" alt={"Wähle deinen Server aus der gezeigten Liste."}>
+  Wähle deinen Server aus der gezeigten Liste.
+</GuideImage>
 
-## Zugriff teilen
+## 2. Modul öffnen
 
-Wenn ein Administrator den Server nicht öffnen kann, soll der Eigentümer die [Bot-Einstellungen](bot-settings.md) prüfen. Fehlt der Bot, folge der [Installationsanleitung](setup.md).
+Prüfe den aktuellen Server und wähle das Modul in der Seitenleiste. Auf dem Handy öffnest du zuerst das Menü.
+
+<GuideImage name="dashboard-menu" alt={"Der Rahmen markiert das Begrüßungsmodul."}>
+  Der Rahmen markiert das Begrüßungsmodul.
+</GuideImage>
+
+## 3. Speichern
+
+Klicke nach einer Änderung in der angezeigten Leiste auf Speichern. Prüfe das Ergebnis in Discord.
+
+<GuideImage name="save-changes" alt={"Die Leiste erscheint nach der Änderung."}>
+  Die Leiste erscheint nach der Änderung.
+</GuideImage>
+
+:::tip Erwartetes Ergebnis
+
+Über die Serverliste wechselst du den Server. Bei Zugriffsproblemen siehe [Bot-Einstellungen](bot-settings.md).
+
+:::

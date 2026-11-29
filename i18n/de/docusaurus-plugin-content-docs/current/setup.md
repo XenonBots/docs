@@ -2,23 +2,36 @@
 title: "XenonBots zu einem Server hinzufügen"
 ---
 
-Verwende ein Discord-Konto, das Apps zum Server hinzufügen darf. Wenn jemand anderes die Apps verwaltet, bitte diese Person, den Bot zu autorisieren.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Öffne die [XenonBots-Website](https://xenonbots.com/de) und wähle **Zu Discord hinzufügen**.
-2. Wähle in Discord deinen Server aus, prüfe die angeforderten Berechtigungen und autorisiere den Bot.
-3. Öffne das [Dashboard](https://xenonbots.com/de/dashboard), melde dich an und wähle denselben Server aus.
-4. Richte [Begrüßung und Abschied](welcome-goodbye.md) oder [Tickets](tickets.md) ein. Speichere die Einstellungen und prüfe das Ergebnis in Discord.
+Beginne hier, wenn du XenonBots zum ersten Mal hinzufügst.
 
-![XenonBots-Startseite mit Schaltflächen zum Hinzufügen des Bots und Öffnen des Dashboards](/img/setup-en.jpg)
+## 1. Bot hinzufügen
+
+Klicke auf [XenonBots](https://xenonbots.com/de) auf **Add Xenon to Discord**.
+
+<GuideImage source="/img/setup-en.jpg" alt={"Der grüne Knopf öffnet die Discord-Autorisierung."}>
+  Der grüne Knopf öffnet die Discord-Autorisierung.
+</GuideImage>
+
+## 2. In Discord autorisieren
+
+Wähle den Server, prüfe die Berechtigungen und autorisiere den Bot mit einem Konto, das Apps hinzufügen darf.
+
+## 3. Denselben Server im Dashboard öffnen
+
+Melde dich im [Dashboard](https://xenonbots.com/de/dashboard) mit Discord an und wähle den Server aus der Liste mit XenonBots.
+
+<GuideImage name="select-server" alt={"Nova Community ist der Beispielserver."}>
+  Nova Community ist der Beispielserver.
+</GuideImage>
+
+:::tip Erwartetes Ergebnis
+
+Das Server-Dashboard ist bereit. Richte eine [Begrüßungsnachricht](welcome-goodbye.md) oder ein [Ticket-Panel](tickets.md) ein.
+
+:::
 
 ## Der Server wird nicht angezeigt
 
 Prüfe, ob du das richtige Discord-Konto verwendest und den Server verwalten darfst. Aktualisiere die Serverliste, wenn du den Bot bei geöffnetem Dashboard hinzugefügt hast. Unter [Berechtigungen](permissions.md) findest du Hinweise zu Kanälen und Rollen.
-
-## Vor der Einladung
-
-Verwende den Eigentümer-Account oder ein Konto, das Apps hinzufügen darf. Prüfe Server und Berechtigungen im Discord-Dialog. Der Dashboard-Zugriff richtet sich nach der Einstellung des Servers. Siehe [Bot-Einstellungen](bot-settings.md).
-
-## Erste Einrichtung
-
-Erstelle einen Testkanal und einen privaten Teamkanal. Richte ein Modul ein, speichere und prüfe es in Discord. Nutze die [Dashboard-Anleitung](dashboard.md) oder `/help`.

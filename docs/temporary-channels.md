@@ -2,13 +2,31 @@
 title: "Temporary voice channels"
 ---
 
-Let members open temporary rooms from a designated voice channel.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Create a voice channel for members to join to create a room, and choose the category where rooms should appear.
-2. Open **Temporary Channels**. Select the trigger channel and category, review the available settings, and save.
-3. Join the trigger channel and check that a room opens in the selected category.
+Let members create a personal voice room by joining one voice channel. This module requires Premium.
 
-If no room appears, check the selected trigger and that XenonBots can manage channels and move members in the relevant area. See [permissions](permissions.md).
+## 1. Set up the destination
+
+Create a **Voice rooms** category, a **Join to create** voice channel, and a text channel such as `#room-controls`.
+
+## 2. Choose all three in the dashboard
+
+Open **Temporary Channels**, turn it on, and select the category, voice trigger, and interface channel.
+
+<GuideImage name="voice-settings" alt={"From Basic settings, choose where rooms are created and where controls are posted."}>
+  From Basic settings, choose where rooms are created and where controls are posted.
+</GuideImage>
+
+## 3. Save, send the interface, and join
+
+Save the settings. Use **Send interface** to post the controls. Join the trigger channel to confirm the bot creates and moves you into a room.
+
+:::tip What you should see
+
+If it does not move you, check [channel permissions](permissions.md), including Manage Channels and Move Members.
+
+:::
 
 ## Publish the room controls
 

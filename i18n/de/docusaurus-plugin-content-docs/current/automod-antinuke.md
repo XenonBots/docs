@@ -2,17 +2,31 @@
 title: "AutoMod und Anti-Nuke"
 ---
 
-**AutoMod** hilft bei unerwünschten Nachrichten. **Anti-Nuke** überwacht administrative Aktionen, die viele Bereiche eines Servers betreffen können.
+import GuideImage from '@site/src/components/GuideImage';
 
-## AutoMod einrichten
+Nutze AutoMod für Nachrichten und Serverschutz für Verwaltungsaktionen.
 
-Wähle die Regeln, Aktionen und Ausnahmen. Speichere die Einstellungen und teste sie in einem Teamkanal. Wenn eine Regel einen Kanal oder eine Rolle unerwartet überspringt, prüfe die Ausnahmen.
+## 1. Eine AutoMod-Regel einrichten
 
-## Anti-Nuke einrichten
+Öffne AutoMod unter Sicherheit, aktiviere es und wähle eine Regel. Bearbeite die Aktion und speichere.
 
-Prüfe die Regeln, die Ausnahmen für Team und Bots und die festgelegte Reaktion. Beginne mit Ereignissen, die dein Team nachvollziehen kann. Stimme Bot-Rolle und Berechtigungen auf deine Regeln ab.
+<GuideImage name="automod-rules" alt={"Der Schalter aktiviert die Regel. Bearbeiten öffnet ihre Einstellungen."}>
+  Der Schalter aktiviert die Regel. Bearbeiten öffnet ihre Einstellungen.
+</GuideImage>
 
-Nutze die [Protokolle](logs.md) für die Überprüfung und prüfe die [Berechtigungen](permissions.md), wenn eine protokollierte Aktion nicht ausgeführt wird.
+## 2. Ergebnis prüfen
+
+Lege bei Bedarf einen Hinweiskanal fest und teste mit einer betroffenen Rolle.
+
+## 3. Serverschutz einrichten
+
+Öffne den Serverschutz und aktiviere die benötigten Regeln. Prüfe Audit-Log und Rechte für die Aktion.
+
+:::note Nächste Schritte
+
+Siehe [Logs](logs.md) und [Server-Bots](server-bots.md).
+
+:::
 
 ## Regeln, Hinweise und Tarife
 

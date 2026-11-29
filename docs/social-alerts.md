@@ -2,9 +2,31 @@
 title: "Social alerts"
 ---
 
-## YouTube alerts
+import GuideImage from '@site/src/components/GuideImage';
 
-YouTube alerts require Premium on the selected server. Open **Social Alerts → YouTube Alerts**, enter the public YouTube channel URL or handle, and choose the Discord destination. Enable the alert and save. Providers marked **Coming soon** in the sidebar are awaiting release.
+Post a message in Discord when a YouTube channel uploads a public video. YouTube alerts require Premium on this server.
+
+## 1. Open YouTube Alerts
+
+Choose the server, then open **Social Alerts → YouTube Alerts**.
+
+## 2. Set the source and destination
+
+Enter the public YouTube channel URL or handle. Select a channel such as `#video-alerts`, and enable the alert.
+
+<GuideImage name="youtube-alert" alt={"The source field is the YouTube channel. The alert channel is where Discord will receive the post."}>
+  The source field is the YouTube channel. The alert channel is where Discord will receive the post.
+</GuideImage>
+
+## 3. Save and verify a new upload
+
+Use `{title}` and `{url}` in the notification, then save. Look for the next public upload in the selected channel.
+
+:::note Next steps
+
+Other providers marked Coming Soon are awaiting release. See [message variables](message-variables.md) to personalize the alert.
+
+:::
 
 ## Message and delivery
 

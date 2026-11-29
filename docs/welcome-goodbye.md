@@ -2,28 +2,51 @@
 title: "Welcome & Goodbye"
 ---
 
-Send a welcome or goodbye message to a Discord channel when a member joins or leaves.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Select your server, open **Welcome & Goodbye**, and turn on the module.
-2. Enable **Welcome message**, choose **Send to a channel**, and select your channel.
-3. Enable **Goodbye message**, select a destination, and set the text independently.
-4. Click **Save changes**.
+Send a message in Discord when someone joins or leaves your server.
 
-## Copyable messages
+## 1. Open the module
 
-Welcome:
+Select your server, open **Welcome & Goodbye** in the sidebar, and turn on the switch at the top.
+
+<GuideImage name="dashboard-menu" alt={"Open the highlighted module to find the top switch."}>
+  Open the highlighted module to find the top switch.
+</GuideImage>
+
+## 2. Set up the welcome message
+
+Turn on **Welcome message**. Paste the example, choose **Send to a channel**, and select `#welcome` or your own channel.
 
 ```text
 Hey {user}, welcome to {server}! 👋
 ```
 
-Goodbye:
+<GuideImage name="welcome-message" alt={"The bottom selector chooses the destination for new-member messages."}>
+  The bottom selector chooses the destination for new-member messages.
+</GuideImage>
+
+## 3. Set up the goodbye message
+
+Turn on **Goodbye message**, enter the text and select `#goodbye` or your own channel.
 
 ```text
 {userName} has left the server. Take care!
 ```
 
-Use `{user}` to render a Discord mention, `{userName}` for a plain name, and `{server}` for the server name. If the goodbye message is missing, check that its own toggle and destination are set and that the bot can send there.
+<GuideImage name="goodbye-message" alt={"The goodbye switch and channel are configured separately."}>
+  The goodbye switch and channel are configured separately.
+</GuideImage>
+
+## 4. Save and check in Discord
+
+Click **Save changes**. A new member joining should receive a welcome in the selected channel. When someone leaves, the goodbye message should appear in its own channel.
+
+:::tip What you should see
+
+Use `{user}` for a mention and `{userName}` for a plain name. See [more message variables](message-variables.md).
+
+:::
 
 ## Delivery, cards, and join roles
 

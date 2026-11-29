@@ -2,9 +2,31 @@
 title: "Alertas de redes sociales"
 ---
 
-## Avisos de YouTube
+import GuideImage from '@site/src/components/GuideImage';
 
-Los avisos de YouTube requieren Premium en el servidor elegido. Abre Avisos de YouTube, introduce la URL pública del canal o su identificador y elige el canal de Discord. Activa y guarda. Las plataformas marcadas Próximamente esperan su lanzamiento.
+Anuncia vídeos públicos nuevos de YouTube en Discord. Los avisos requieren Premium.
+
+## 1. Abrir avisos de YouTube
+
+Elige el servidor y abre Avisos de YouTube.
+
+## 2. Elegir fuente y destino
+
+Escribe la URL pública o el identificador del canal. Elige `#video-alerts` como destino y activa el aviso.
+
+<GuideImage name="youtube-alert" alt={"La fuente es de YouTube y el canal de aviso es de Discord."}>
+  La fuente es de YouTube y el canal de aviso es de Discord.
+</GuideImage>
+
+## 3. Guardar y comprobar
+
+Usa `{title}` y `{url}`, guarda y comprueba el siguiente vídeo público.
+
+:::note Siguiente paso
+
+Las plataformas marcadas Próximamente esperan su lanzamiento. Consulta las [variables](message-variables.md).
+
+:::
 
 ## Mensaje y envío
 

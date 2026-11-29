@@ -449,5 +449,8 @@
   },
   "home.guide.faq.description": {
     "message": "إجابات حول التثبيت وإدارة عدة سيرفرات والفوترة."
+  },
+  "guide.image.zoom": {
+    "message": "فتح الصورة بالحجم الكامل"
   }
 }

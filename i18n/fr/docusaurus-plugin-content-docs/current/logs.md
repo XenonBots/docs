@@ -2,12 +2,31 @@
 title: "Envoyer des journaux à l’équipe"
 ---
 
-1. Créez un salon réservé à l’équipe, par exemple `#staff-logs`.
-2. Ouvrez **Journaux** dans le tableau de bord et activez les événements souhaités.
-3. Attribuez une destination à chaque événement ou groupe sélectionné, puis enregistrez.
-4. Déclenchez un événement ordinaire dans un salon de test pour vérifier la réception.
+import GuideImage from '@site/src/components/GuideImage';
 
-Sur un grand serveur, vous pouvez séparer les événements de modération de ceux liés aux membres. Si un événement n’apparaît pas, vérifiez son réglage et les [permissions](permissions.md) du salon de destination.
+Envoyez les événements utiles dans un salon privé d’équipe.
+
+## 1. Préparer le salon
+
+Créez `#staff-logs`. Autorisez le bot à voir le salon, envoyer et intégrer des liens.
+
+## 2. Choisir les événements
+
+Ouvrez les journaux dans Sécurité. Activez les journaux puis choisissez les événements et leur salon.
+
+<GuideImage name="logs-events" alt={"Chaque événement a son interrupteur et sa destination. Le bannissement est activé dans l’exemple."}>
+  Chaque événement a son interrupteur et sa destination. Le bannissement est activé dans l’exemple.
+</GuideImage>
+
+## 3. Enregistrer et essayer
+
+Activez le suivi des modifications et modifiez un message de test. Vérifiez `#staff-logs`.
+
+:::tip Résultat attendu
+
+Si rien n’apparaît, vérifiez l’événement, le salon et les droits.
+
+:::
 
 ## Choisir les événements et vérifier la livraison
 

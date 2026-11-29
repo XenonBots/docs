@@ -2,21 +2,35 @@
 title: "Embeds and automatic replies"
 ---
 
-Use **Embed Messages** for information that should remain visible, such as rules or a support menu. Use **Auto Responder** for repeated questions.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Create an embed
+Set up a reply for a repeated question, or publish a formatted message you can keep in a channel.
 
-Open **Embed Messages**, create a message, fill in its title and description, and preview it. Select a channel before using the send option. Start with a test channel so you can verify the finished message.
+## 1. Open Auto Responder
 
-## Create an automatic reply
+Select **Auto Responder** in the sidebar, enable it, then click **Add response**.
 
-Open **Auto Responder** and add a rule. Enter the trigger and reply, pick a matching mode and channel restrictions where available, and save. Test both the exact prompt and a normal message that should behave as usual.
+## 2. Enter a keyword and response
 
-Example reply for a help keyword:
+Enter `help` in Trigger and write a reply. Use exact matching and choose a test channel for your first rule.
 
 ```text
-Need assistance? Open a ticket in the support channel.
+Need help? Open a ticket in #support.
 ```
+
+<GuideImage name="auto-reply" alt={"The trigger is what a member types. The response is what XenonBots sends."}>
+  The trigger is what a member types. The response is what XenonBots sends.
+</GuideImage>
+
+## 3. Save and type the trigger
+
+Save. Type `help` in the enabled channel and confirm the reply arrives.
+
+:::note Next steps
+
+For a message you want members to refer back to, use **Components V2 Messages**. Choose a channel, fill in the title and body, preview it, and send.
+
+:::
 
 ## Publish and test a real message
 

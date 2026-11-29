@@ -2,24 +2,51 @@
 title: "Begrüßungs- und Abschiedsnachrichten"
 ---
 
-Sende eine Nachricht in Discord, wenn ein Mitglied deinem Server beitritt oder ihn verlässt.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Wähle deinen Server aus, öffne **Begrüßung und Abschied** und aktiviere das Modul.
-2. Aktiviere die **Begrüßungsnachricht**, wähle den Versand in einen Kanal und lege den Zielkanal fest.
-3. Aktiviere die **Abschiedsnachricht** und richte Text und Zielkanal separat ein.
-4. Klicke auf **Änderungen speichern**.
+Sende bei Beitritt und Austritt eine Nachricht in Discord.
 
-## Beispiele zum Kopieren
+## 1. Modul öffnen
 
-~~~text
+Wähle den Server, öffne Begrüßung und Abschied und aktiviere den Schalter oben.
+
+<GuideImage name="dashboard-menu" alt={"Öffne das markierte Modul."}>
+  Öffne das markierte Modul.
+</GuideImage>
+
+## 2. Begrüßung einrichten
+
+Aktiviere die Begrüßungsnachricht, füge das Beispiel ein und wähle den Versand nach `#welcome` oder in deinen Kanal.
+
+```text
 Hallo {user}, willkommen auf {server}! 👋
-~~~
+```
 
-~~~text
+<GuideImage name="welcome-message" alt={"Der untere Selektor bestimmt den Begrüßungskanal."}>
+  Der untere Selektor bestimmt den Begrüßungskanal.
+</GuideImage>
+
+## 3. Abschied einrichten
+
+Aktiviere die Abschiedsnachricht, gib den Text ein und wähle `#goodbye` oder deinen Kanal.
+
+```text
 {userName} hat den Server verlassen. Mach’s gut!
-~~~
+```
 
-`{user}` zeigt eine Discord-Erwähnung an, `{userName}` einen Namen ohne Erwähnung und `{server}` den Servernamen. Fehlt die Abschiedsnachricht, prüfe ihren eigenen Schalter, den Zielkanal und die Sendeberechtigung des Bots.
+<GuideImage name="goodbye-message" alt={"Der Abschied hat einen eigenen Schalter und Kanal."}>
+  Der Abschied hat einen eigenen Schalter und Kanal.
+</GuideImage>
+
+## 4. Speichern und prüfen
+
+Speichere. Ein neuer Beitritt oder Austritt sollte die passende Nachricht im gewählten Kanal auslösen.
+
+:::tip Erwartetes Ergebnis
+
+Nutze `{user}` für eine Erwähnung und `{userName}` für den Namen. Siehe [Variablen](message-variables.md).
+
+:::
 
 ## Versand, Begrüßungskarte und Rollen
 

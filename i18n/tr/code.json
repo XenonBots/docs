@@ -112,5 +112,8 @@
   },
   "home.guide.faq.description": {
     "message": "Kurulum, birden fazla sunucu ve ödeme sorularını yanıtlayın."
+  },
+  "guide.image.zoom": {
+    "message": "Görseli tam boyutta aç"
   }
 }

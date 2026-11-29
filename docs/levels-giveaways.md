@@ -2,17 +2,31 @@
 title: "Levels and giveaways"
 ---
 
-## Levels and role rewards
+import GuideImage from '@site/src/components/GuideImage';
 
-Configuring the leveling module, automatic text and voice XP, and level role rewards requires Premium on that server.
+Give active members role rewards or run a giveaway from the dashboard.
 
-In **Levels**, review the XP settings and exclusions. Add a role reward for a specific level, save, and check that the bot can manage the reward role. See [role order](permissions.md).
+## 1. Choose how members earn XP
 
-## Giveaways
+Open **Levels** with Premium active. Enable the module, select the text or voice activity you want to count, and choose a level-up channel.
 
-Open **Giveaway**, create a giveaway, and specify the prize, destination channel, end time, and number of winners. Review entry conditions and publish. Test that the entry message is visible to the intended members.
+## 2. Add one level reward
 
-Before using a scheduled giveaway, confirm the time displayed in the dashboard and review it again after saving.
+Open **Rewards**. Pick a level and role, such as Member at level 5. Move the bot’s role above the reward role. Save and check progress with `/rank`.
+
+<GuideImage name="level-reward" alt={"A reward links a level to a Discord role."}>
+  A reward links a level to a Discord role.
+</GuideImage>
+
+## 3. Create a giveaway
+
+Open **Giveaway → Create giveaway**. Enter the prize, channel and duration, then create it. Open **All giveaways** to verify its status.
+
+:::note Next steps
+
+For a first test, use a private channel where your team can check the giveaway message and entry button.
+
+:::
 
 ## XP rewards and giveaway lifecycle
 

@@ -2,11 +2,31 @@
 title: "Salons vocaux temporaires"
 ---
 
-1. Créez un salon vocal déclencheur et choisissez la catégorie qui accueillera les salons temporaires.
-2. Dans **Salons temporaires**, sélectionnez ce salon et cette catégorie. Vérifiez les options puis enregistrez.
-3. Rejoignez le salon déclencheur et vérifiez qu’un salon est créé dans la catégorie choisie.
+import GuideImage from '@site/src/components/GuideImage';
 
-Si rien ne se passe, vérifiez la sélection du salon et les [permissions](permissions.md) pour gérer les salons et déplacer les membres.
+Permettez aux membres de créer un salon vocal en rejoignant un salon déclencheur. Premium est requis.
+
+## 1. Préparer les salons
+
+Créez une catégorie vocale, un salon vocal déclencheur et un salon écrit `#room-controls`.
+
+## 2. Choisir les destinations
+
+Activez les salons temporaires dans le tableau de bord et sélectionnez la catégorie, le salon déclencheur et le salon d’interface.
+
+<GuideImage name="voice-settings" alt={"Ces réglages définissent la destination des salons et celle des commandes."}>
+  Ces réglages définissent la destination des salons et celle des commandes.
+</GuideImage>
+
+## 3. Enregistrer, envoyer et vérifier
+
+Enregistrez, envoyez l’interface, puis rejoignez le salon déclencheur. Le bot doit ouvrir un salon et vous y déplacer.
+
+:::tip Résultat attendu
+
+Si le déplacement échoue, consultez les [droits](permissions.md).
+
+:::
 
 ## Publier les commandes du salon
 

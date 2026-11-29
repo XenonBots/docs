@@ -2,17 +2,35 @@
 title: "Embeds et réponses automatiques"
 ---
 
-## Créer un embed
+import GuideImage from '@site/src/components/GuideImage';
 
-Dans **Messages intégrés**, créez un message, ajoutez un titre et une description, puis vérifiez l’aperçu. Sélectionnez un salon avant l’envoi. Un salon de test permet de voir le résultat final.
+Répondez à une question fréquente ou publiez un message mis en forme.
 
-## Créer une réponse automatique
+## 1. Ouvrir la réponse automatique
 
-Dans **Réponse automatique**, créez une règle avec un texte déclencheur et une réponse. Choisissez le mode de correspondance et les restrictions de salon disponibles, puis enregistrez. Essayez le déclencheur ainsi qu’un message ordinaire.
+Activez les réponses automatiques, puis ajoutez une réponse.
 
-~~~text
-Besoin d’aide ? Ouvrez un ticket dans le salon d’assistance.
-~~~
+## 2. Saisir un déclencheur et une réponse
+
+Entrez `help` comme déclencheur, rédigez la réponse et choisissez une correspondance exacte dans un salon de test.
+
+```text
+Besoin d’aide ? Ouvrez un ticket dans #support.
+```
+
+<GuideImage name="auto-reply" alt={"Le membre écrit le déclencheur. XenonBots envoie la réponse."}>
+  Le membre écrit le déclencheur. XenonBots envoie la réponse.
+</GuideImage>
+
+## 3. Enregistrer et essayer
+
+Enregistrez et tapez `help` dans le salon autorisé.
+
+:::note Pour aller plus loin
+
+Pour une annonce à conserver, ouvrez les messages Components V2, choisissez le salon, rédigez le message, vérifiez l’aperçu et envoyez.
+
+:::
 
 ## Publier et tester un message
 

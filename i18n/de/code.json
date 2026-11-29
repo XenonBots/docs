@@ -109,5 +109,8 @@
   },
   "home.guide.faq.description": {
     "message": "Antworten zur Einrichtung, zu Servern und zur Abrechnung."
+  },
+  "guide.image.zoom": {
+    "message": "Bild in voller Größe öffnen"
   }
 }

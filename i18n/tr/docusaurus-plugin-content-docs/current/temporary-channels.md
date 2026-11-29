@@ -2,11 +2,31 @@
 title: "Geçici ses kanalları"
 ---
 
-1. Üyelerin odayı oluşturmak için katılacağı ses kanalını açın ve odaların kategorisini seçin.
-2. **Geçici kanallar** bölümünde tetikleyici kanalı ve kategoriyi belirleyin. Ayarları inceleyip kaydedin.
-3. Tetikleyici kanala katılıp seçtiğiniz kategoride bir oda açıldığını kontrol edin.
+import GuideImage from '@site/src/components/GuideImage';
 
-Oda oluşmuyorsa doğru tetikleyicinin seçildiğini ve botun kanalları yönetip üyeleri taşıyabildiğini doğrulayın. [İzinler rehberine](permissions.md) bakın.
+Bir ses kanalına katılarak oda açılmasını sağlayın. Premium gereklidir.
+
+## 1. Kanalları hazırlayın
+
+Oda kategorisini, oluşturma ses kanalını ve `#room-controls` gibi bir metin kanalını oluşturun.
+
+## 2. Panelde seçim yapın
+
+Geçici kanalları açın. Kategori, oluşturma kanalı ve arayüz kanalını seçin.
+
+<GuideImage name="voice-settings" alt={"Bu ayarlar odaların ve kontrollerin konumunu belirler."}>
+  Bu ayarlar odaların ve kontrollerin konumunu belirler.
+</GuideImage>
+
+## 3. Kaydedip arayüzü gönderin
+
+Kaydedin, arayüzü gönderin ve oluşturma kanalına katılın. Bot bir oda açıp sizi taşımalıdır.
+
+:::tip Beklenen sonuç
+
+Sorun varsa [izinleri](permissions.md) kontrol edin.
+
+:::
 
 ## Oda kontrollerini yayımlama
 

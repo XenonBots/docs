@@ -2,15 +2,31 @@
 title: "Level und Gewinnspiele"
 ---
 
-## Level und Rollenbelohnungen
+import GuideImage from '@site/src/components/GuideImage';
 
-Level-Einstellungen, automatische XP durch Text und Sprache und Belohnungsrollen erfordern Premium auf diesem Server.
+Belohne Aktivität oder erstelle ein Gewinnspiel im Dashboard.
 
-Prüfe unter **Level** die XP-Einstellungen und Ausschlüsse. Füge für ein bestimmtes Level eine Rollenbelohnung hinzu und speichere. Stelle sicher, dass der Bot die Rolle verwalten kann. Siehe [Rollenreihenfolge](permissions.md).
+## 1. XP-Vergabe einstellen
 
-## Gewinnspiele
+Öffne Levels mit Premium, aktiviere das Modul und wähle Text- oder Sprachaktivität. Wähle den Hinweiskanal.
 
-Lege unter **Gewinnspiele** Preis, Zielkanal, Endzeit, Anzahl der Gewinner und Teilnahmebedingungen fest. Veröffentliche das Gewinnspiel und prüfe die Sichtbarkeit für die vorgesehenen Mitglieder. Bei geplanten Gewinnspielen kontrollierst du die Uhrzeit nach dem Speichern.
+## 2. Rollenbelohnung hinzufügen
+
+Lege Level und Rolle fest. Positioniere den Bot oberhalb der Rolle, speichere und prüfe mit `/rank`.
+
+<GuideImage name="level-reward" alt={"Eine Belohnung verbindet Level und Discord-Rolle."}>
+  Eine Belohnung verbindet Level und Discord-Rolle.
+</GuideImage>
+
+## 3. Gewinnspiel erstellen
+
+Gib Preis, Kanal und Dauer an, erstelle das Spiel und prüfe seinen Status in der Liste.
+
+:::note Nächste Schritte
+
+Nutze zum Test einen privaten Kanal und prüfe Nachricht und Schaltfläche.
+
+:::
 
 ## XP-Belohnungen und Gewinnspielablauf
 

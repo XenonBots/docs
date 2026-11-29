@@ -2,11 +2,31 @@
 title: "Canales de voz temporales"
 ---
 
-1. Crea un canal de voz para iniciar la creación y elige la categoría de los canales temporales.
-2. En **Canales temporales**, selecciona el canal de activación y la categoría, revisa las opciones y guarda.
-3. Entra en el canal de activación y comprueba que se crea un canal en la categoría elegida.
+import GuideImage from '@site/src/components/GuideImage';
 
-Si no aparece, comprueba el canal seleccionado y los [permisos](permissions.md) para gestionar canales y mover miembros.
+Permite crear salas de voz al entrar a un canal. Necesitas Premium.
+
+## 1. Preparar los canales
+
+Crea una categoría, un canal de voz inicial y un canal de texto como `#room-controls`.
+
+## 2. Asignar los destinos
+
+Activa Canales temporales y elige la categoría, el canal inicial y el de los controles.
+
+<GuideImage name="voice-settings" alt={"Estos campos deciden dónde se crean las salas y dónde aparecen los controles."}>
+  Estos campos deciden dónde se crean las salas y dónde aparecen los controles.
+</GuideImage>
+
+## 3. Guardar, publicar y probar
+
+Guarda y envía la interfaz. Entra al canal de voz inicial y comprueba que el bot te mueve a la sala nueva.
+
+:::tip Resultado esperado
+
+Si no puede hacerlo, revisa los [permisos](permissions.md).
+
+:::
 
 ## Publicar los controles de sala
 

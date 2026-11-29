@@ -2,17 +2,31 @@
 title: "AutoMod y Anti-Nuke"
 ---
 
-**AutoMod** ayuda a gestionar mensajes no deseados. **Anti-Nuke** vigila acciones administrativas que pueden afectar a gran parte del servidor.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Configurar AutoMod
+Usa AutoMod para mensajes y Protección del servidor para acciones administrativas.
 
-Elige las reglas, acciones y excepciones. Guarda los cambios y prueba en un canal del equipo. Si una regla se salta un canal o rol inesperadamente, revisa las excepciones.
+## 1. Configurar una regla
 
-## Configurar Anti-Nuke
+Abre AutoMod en Seguridad, actívalo y elige una regla. Edita la acción y guarda.
 
-Revisa las reglas, las excepciones para bots y equipo y la respuesta configurada. Empieza por eventos que el equipo pueda revisar. Ajusta el rol y los permisos del bot a las acciones habilitadas.
+<GuideImage name="automod-rules" alt={"El interruptor activa la regla. Editar abre su configuración."}>
+  El interruptor activa la regla. Editar abre su configuración.
+</GuideImage>
 
-Utiliza los [registros](logs.md) para el seguimiento y revisa los [permisos](permissions.md) si se registra una acción que no puede ejecutarse.
+## 2. Comprobar la acción
+
+Si necesitas avisos, elige un canal para el equipo. Prueba con un rol sujeto a la regla.
+
+## 3. Configurar la protección del servidor
+
+Abre la protección y activa las reglas deseadas. Comprueba el permiso del registro de auditoría y los permisos para la acción.
+
+:::note Siguiente paso
+
+Consulta los [registros](logs.md) y los [bots del servidor](server-bots.md).
+
+:::
 
 ## Reglas, avisos y planes
 

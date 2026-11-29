@@ -2,17 +2,31 @@
 title: "AutoMod and Anti-Nuke"
 ---
 
-Use **AutoMod** for unwanted message activity. Use **Anti-Nuke** for administrative actions that can affect many parts of a server. Choose the rules that match your server's workflow.
+import GuideImage from '@site/src/components/GuideImage';
 
-## Configure AutoMod
+Use AutoMod for messages and Server Protection for administrative actions.
 
-Open **AutoMod**, choose the rules relevant to your server, and configure their actions and exemptions. Save and test in a channel set aside for staff. Review exemptions when a rule unexpectedly skips a channel or role.
+## 1. Start with one AutoMod rule
 
-## Configure Anti-Nuke
+Open **Security → Automod** and enable it. Choose a rule such as **Message Burst**. Open **Edit**, set the action, and save.
 
-Open **Anti-Nuke** and review the rules, the staff and bot exemptions, and the configured response. Start with the events staff know how to review. Keep the bot's role and permissions aligned with the actions you enabled.
+<GuideImage name="automod-rules" alt={"The switch turns on the rule. Edit opens the rule’s own settings."}>
+  The switch turns on the rule. Edit opens the rule’s own settings.
+</GuideImage>
 
-Use [Logs](logs.md) to make staff review easy, and see [permissions](permissions.md) if an action is recorded but cannot be applied.
+## 2. Check the result
+
+Select a staff alert channel if you need alerts. Test in a dedicated channel using a role subject to the rule.
+
+## 3. Configure Server Protection separately
+
+Open **Server Protection**, then enable only the rules you need. Verify the bot can view the audit log and perform the selected actions.
+
+:::note Next steps
+
+Review [Logs](logs.md) and [Server bots](server-bots.md) for alerts and approved integrations.
+
+:::
 
 ## Rules, alerts, and plan availability
 

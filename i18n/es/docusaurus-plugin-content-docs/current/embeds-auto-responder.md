@@ -2,17 +2,35 @@
 title: "Embeds y respuestas automáticas"
 ---
 
-## Crear un embed
+import GuideImage from '@site/src/components/GuideImage';
 
-En **Mensajes embed**, crea un mensaje con título y descripción y abre la vista previa. Selecciona un canal antes de enviarlo. Puedes empezar por un canal de pruebas para revisar el resultado.
+Responde automáticamente una pregunta frecuente o publica un mensaje con formato.
 
-## Crear una respuesta automática
+## 1. Abrir Respuesta automática
 
-En **Respuesta automática**, añade una regla con su texto de activación y su respuesta. Selecciona el tipo de coincidencia y las restricciones de canal disponibles. Guarda y prueba tanto la frase de activación como un mensaje normal.
+Activa la opción y añade una respuesta.
 
-~~~text
-¿Necesitas ayuda? Abre un ticket en el canal de soporte.
-~~~
+## 2. Escribir disparador y respuesta
+
+Usa `help` como disparador, escribe la respuesta y usa coincidencia exacta en un canal de pruebas.
+
+```text
+¿Necesitas ayuda? Abre un ticket en #support.
+```
+
+<GuideImage name="auto-reply" alt={"El usuario escribe el disparador. XenonBots envía la respuesta."}>
+  El usuario escribe el disparador. XenonBots envía la respuesta.
+</GuideImage>
+
+## 3. Guardar y probar
+
+Guarda y escribe `help` en el canal permitido.
+
+:::note Siguiente paso
+
+Para un aviso fijo, abre Mensajes de Components V2, elige el canal, redacta el mensaje, revisa la vista previa y envíalo.
+
+:::
 
 ## Publicar y probar un mensaje
 

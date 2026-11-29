@@ -2,24 +2,51 @@
 title: "Karşılama ve veda mesajları"
 ---
 
-Bir üye sunucuya katıldığında veya sunucudan ayrıldığında Discord kanalına mesaj gönderin.
+import GuideImage from '@site/src/components/GuideImage';
 
-1. Sunucunuzu seçin, **Karşılama ve veda** bölümünü açın ve modülü etkinleştirin.
-2. **Karşılama mesajını** açın, kanala gönderme seçeneğini kullanın ve hedefi seçin.
-3. **Veda mesajını** açıp metnini ve hedef kanalını ayrı ayrı ayarlayın.
-4. **Değişiklikleri kaydet** seçeneğine tıklayın.
+Üye katıldığında veya ayrıldığında Discord’a mesaj gönderin.
 
-## Kopyalanabilir örnekler
+## 1. Modülü açın
 
-~~~text
+Sunucuyu seçin, Karşılama ve veda modülünü açın ve üstteki düğmeyi etkinleştirin.
+
+<GuideImage name="dashboard-menu" alt={"Çerçevedeki modülü açın."}>
+  Çerçevedeki modülü açın.
+</GuideImage>
+
+## 2. Karşılama mesajı ayarlayın
+
+Karşılamayı etkinleştirin. Örneği yapıştırın ve kanal gönderimiyle `#welcome` veya kendi kanalınızı seçin.
+
+```text
 Merhaba {user}, {server} sunucusuna hoş geldin! 👋
-~~~
+```
 
-~~~text
-{userName} sunucudan ayrıldı. Görüşmek üzere!
-~~~
+<GuideImage name="welcome-message" alt={"Alttaki seçenek karşılama kanalını belirler."}>
+  Alttaki seçenek karşılama kanalını belirler.
+</GuideImage>
 
-`{user}` Discord’da üyeyi etiketler, `{userName}` adı düz metin olarak gösterir, `{server}` ise sunucu adını yazar. Veda mesajı görünmüyorsa kendi anahtarını, hedef kanalı ve botun gönderme iznini kontrol edin.
+## 3. Veda mesajı ayarlayın
+
+Vedayı etkinleştirin, metni yazın ve `#goodbye` veya kendi kanalınızı seçin.
+
+```text
+{userName} sunucudan ayrıldı. Görüşürüz!
+```
+
+<GuideImage name="goodbye-message" alt={"Veda mesajının anahtarı ve kanalı ayrıdır."}>
+  Veda mesajının anahtarı ve kanalı ayrıdır.
+</GuideImage>
+
+## 4. Kaydedip kontrol edin
+
+Kaydedin. Yeni katılım veya ayrılık ilgili kanalda mesaj göstermeli.
+
+:::tip Beklenen sonuç
+
+Etiket için `{user}`, düz ad için `{userName}` kullanın. [Değişkenlere](message-variables.md) bakın.
+
+:::
 
 ## Teslimat, karşılama kartı ve roller
 

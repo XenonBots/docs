@@ -2,11 +2,31 @@
 title: "Temporäre Sprachkanäle"
 ---
 
-1. Erstelle einen Sprachkanal, den Mitglieder betreten können, um einen temporären Kanal zu öffnen. Wähle die Zielkategorie aus.
-2. Lege unter **Temporäre Kanäle** den Auslöser und die Kategorie fest, prüfe die Optionen und speichere.
-3. Betritt den Auslöserkanal und kontrolliere, ob in der gewählten Kategorie ein neuer Kanal erscheint.
+import GuideImage from '@site/src/components/GuideImage';
 
-Wenn kein Kanal erscheint, prüfe den Auslöser sowie die [Berechtigungen](permissions.md) zum Verwalten von Kanälen und Verschieben von Mitgliedern.
+Erlaube Mitgliedern, beim Betreten eines Sprachkanals einen Raum zu erstellen. Premium ist erforderlich.
+
+## 1. Kanäle vorbereiten
+
+Lege eine Kategorie, einen Ausgangssprachkanal und einen Textkanal wie `#room-controls` an.
+
+## 2. Kanäle auswählen
+
+Aktiviere temporäre Kanäle und wähle Kategorie, Ausgangskanal und Kanal für die Steuerung.
+
+<GuideImage name="voice-settings" alt={"Hier bestimmst du, wo Räume und ihre Bedienelemente erscheinen."}>
+  Hier bestimmst du, wo Räume und ihre Bedienelemente erscheinen.
+</GuideImage>
+
+## 3. Speichern, senden und testen
+
+Speichere und sende die Oberfläche. Betritt den Ausgangskanal. Der Bot sollte einen Raum erstellen und dich dorthin verschieben.
+
+:::tip Erwartetes Ergebnis
+
+Prüfe bei Problemen die [Berechtigungen](permissions.md).
+
+:::
 
 ## Raumsteuerung veröffentlichen
 

@@ -2,17 +2,35 @@
 title: "Gömülü mesajlar ve otomatik yanıtlar"
 ---
 
-## Gömülü mesaj oluşturma
+import GuideImage from '@site/src/components/GuideImage';
 
-**Gömülü mesajlar** bölümünde başlık ve açıklamayla yeni bir mesaj oluşturup önizlemeyi kontrol edin. Göndermeden önce hedef kanalı seçin. Sonucu görmek için bir test kanalından başlayabilirsiniz.
+Sık sorulan bir soruya yanıt ayarlayın veya biçimlendirilmiş mesaj yayımlayın.
 
-## Otomatik yanıt oluşturma
+## 1. Otomatik yanıtı açın
 
-**Otomatik yanıt** bölümünde tetikleyici metin ve yanıt içeren bir kural ekleyin. Eşleşme biçimi ve varsa kanal kısıtlamalarını seçip kaydedin. Tetikleyiciyi ve normal bir mesajı ayrı ayrı deneyin.
+Modülü etkinleştirin ve yanıt ekleyin.
 
-~~~text
-Yardıma mı ihtiyacınız var? Destek kanalında bir talep açın.
-~~~
+## 2. Tetikleyici ve yanıt yazın
+
+Tetikleyici olarak `help` girin, yanıtı yazın ve test kanalında tam eşleşme kullanın.
+
+```text
+Yardıma mı ihtiyacın var? #support kanalında bilet aç.
+```
+
+<GuideImage name="auto-reply" alt={"Üye tetikleyiciyi yazar. XenonBots yanıtı gönderir."}>
+  Üye tetikleyiciyi yazar. XenonBots yanıtı gönderir.
+</GuideImage>
+
+## 3. Kaydedip deneyin
+
+Kaydedin ve izinli kanala `help` yazın.
+
+:::note Sonraki adım
+
+Kalıcı duyuru için Components V2 Messages’ı açın, kanal ve metni seçin, önizleyip gönderin.
+
+:::
 
 ## Mesajı yayımlama ve deneme
 

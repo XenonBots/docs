@@ -2,15 +2,31 @@
 title: "Niveaux et concours"
 ---
 
-## Niveaux et récompenses
+import GuideImage from '@site/src/components/GuideImage';
 
-La configuration du module de niveaux, les gains automatiques d’XP par texte et voix et les rôles de récompense nécessitent Premium sur ce serveur.
+Récompensez l’activité ou lancez un tirage depuis le tableau de bord.
 
-Dans **Niveaux**, vérifiez les réglages XP et les exclusions. Ajoutez un rôle de récompense à un niveau donné, enregistrez et vérifiez que le bot peut le gérer. Consultez [l’ordre des rôles](permissions.md).
+## 1. Configurer les gains d’XP
 
-## Concours
+Ouvrez les niveaux avec Premium, activez le module et sélectionnez l’activité écrite ou vocale. Choisissez le salon d’annonce.
 
-Dans **Concours**, indiquez le lot, le salon, l’heure de fin, le nombre de gagnants et les conditions de participation. Publiez et vérifiez que les membres concernés voient le message. En cas de programmation, contrôlez l’heure affichée après l’enregistrement.
+## 2. Ajouter un rôle de récompense
+
+Choisissez un niveau et un rôle dans Récompenses. Placez le bot au-dessus du rôle, enregistrez et contrôlez avec `/rank`.
+
+<GuideImage name="level-reward" alt={"Une récompense associe un niveau à un rôle Discord."}>
+  Une récompense associe un niveau à un rôle Discord.
+</GuideImage>
+
+## 3. Créer un tirage
+
+Dans les tirages, indiquez le prix, le salon et la durée, puis créez-le. Vérifiez son état dans la liste.
+
+:::note Pour aller plus loin
+
+Testez dans un salon privé pour vérifier le message et le bouton.
+
+:::
 
 ## Récompenses d’XP et déroulement des tirages
 
