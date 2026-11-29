@@ -1,0 +1,26 @@
+{
+  "version.label": {
+    "message": "الحالي",
+    "description": "The label for version current"
+  },
+  "sidebar.guides.category.Getting started": {
+    "message": "ابدأ من هنا",
+    "description": "The label for category 'Getting started' in sidebar 'guides'"
+  },
+  "sidebar.guides.category.Community": {
+    "message": "إدارة المجتمع",
+    "description": "The label for category 'Community' in sidebar 'guides'"
+  },
+  "sidebar.guides.category.Support and safety": {
+    "message": "الدعم والحماية",
+    "description": "The label for category 'Support and safety' in sidebar 'guides'"
+  },
+  "sidebar.guides.category.Automation": {
+    "message": "الأتمتة",
+    "description": "The label for category 'Automation' in sidebar 'guides'"
+  },
+  "sidebar.guides.category.Account and help": {
+    "message": "الحساب والمساعدة",
+    "description": "The label for category 'Account and help' in sidebar 'guides'"
+  }
+}

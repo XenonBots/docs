@@ -1,0 +1,26 @@
+{
+  "title": {
+    "message": "دليل XenonBots",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "شعار XenonBots",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Guides": {
+    "message": "الأدلة",
+    "description": "Navbar item with label Guides"
+  },
+  "item.label.Changelog": {
+    "message": "التحديثات",
+    "description": "Navbar item with label Changelog"
+  },
+  "item.label.Dashboard": {
+    "message": "لوحة التحكم",
+    "description": "Navbar item with label Dashboard"
+  },
+  "item.label.Support": {
+    "message": "الدعم",
+    "description": "Navbar item with label Support"
+  }
+}
