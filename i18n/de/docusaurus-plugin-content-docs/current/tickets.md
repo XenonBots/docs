@@ -31,3 +31,5 @@ Das Panel ist in `#support` sichtbar. Jeder Ticket-Kanal ist für den Ersteller 
 ## Panel, Zuweisung und Supportablauf
 
 Verwalte Limits, Öffnungszeiten, Wartezeiten und automatisches Schließen oder Löschen in den Schutzeinstellungen. Setze Systemnachrichten für Öffnen und Schließen. Leite Protokolle und Transkripte an das Team weiter, wenn die Optionen verfügbar sind. Der kostenlose Tarif bietet eine Schaltfläche und ein offenes Ticket je Mitglied. Bei voller Kategorie kann der Bot benachrichtigen oder eine Ausweichkategorie nutzen. Siehe [Berechtigungen](permissions.md) und [Variablen](message-variables.md).
+
+Bei einer Wiedereröffnung zeigt die Karte die Ticketnummer und wer das Ticket geöffnet und erneut geöffnet hat. Wenn Transkripte aktiviert sind und ein Zielkanal festgelegt wurde, erscheint dort beim Schließen eine Karte mit den beteiligten Personen und der HTML-Datei. Der Bot braucht in diesem Kanal **Dateien anhängen**. Berechtigte Supportmitglieder können das Transkript auch im Ticket exportieren.

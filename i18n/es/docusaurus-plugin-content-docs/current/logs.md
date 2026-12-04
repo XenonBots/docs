@@ -32,6 +32,8 @@ Si no aparece, revisa el evento, el canal y los permisos.
 
 Usa un canal privado. Da al bot permisos para verlo, enviar mensajes e insertar enlaces. Activa los registros y configura canal y color por evento. El plan gratis cubre los eventos básicos de moderación, miembros y mensajes. Consulta el [historial](moderation-history.md).
 
+Los registros y las alertas de protección usan iconos de XenonBots para identificar el evento, las personas implicadas y la acción aplicada. En cambios como un apodo o el nombre de un canal, la tarjeta muestra el valor anterior y el nuevo.
+
 ## Reanudar un evento pausado
 
 Si falta un canal o no es válido, selecciona otro y guarda. Prueba el evento. Restringe al equipo los registros de edición y borrado porque pueden contener los mensajes.

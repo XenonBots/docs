@@ -32,6 +32,8 @@ Fehlt der Eintrag, prüfe Ereignis, Kanal und Berechtigungen.
 
 Nutze einen privaten Team-Kanal. Erlaube dem Bot, den Kanal zu sehen, Nachrichten zu senden und Links einzubetten. Aktiviere Logs und wähle Kanal und Farbe je Ereignis. Kostenlos sind grundlegende Moderations-, Mitglieder- und Nachrichtenereignisse. Siehe [Verlauf](moderation-history.md).
 
+Protokolle und Schutzmeldungen verwenden XenonBots-Symbole, um Ereignis, beteiligte Personen und ergriffene Maßnahme zu kennzeichnen. Bei Änderungen des Spitznamens oder Kanalnamens zeigt die Karte den alten und den neuen Wert.
+
 ## Pausierte Protokolle fortsetzen
 
 Fehlt der Kanal oder passt er nicht, wähle einen verfügbaren, speichere und teste. Protokolle für bearbeitete und gelöschte Nachrichten können Inhalte enthalten und sollten nur für das Team sichtbar sein.

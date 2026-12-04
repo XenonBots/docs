@@ -31,3 +31,5 @@ Panel `#support` kanalındadır. Her bilet açan üyeye ve atanan destek ekibine
 ## Panel, yönlendirme ve destek akışı
 
 Davranış ve koruma bölümünden sınırları, açılış saatlerini, bekleme süresini ve otomatik kapatma ya da silmeyi düzenleyin. Açılış ve kapanış metinleri sistem mesajlarındadır. Varsa kayıt ve dökümleri ekibe gönderin. Ücretsiz planda bir düğme ve üye başına bir açık bilet vardır. Kategori dolunca ayara göre uyarı verilir veya ek kategori kullanılır. [İzinler](permissions.md) ve [değişkenlere](message-variables.md) bakın.
+
+Bir destek talebi yeniden açıldığında kart talep numarasını, ilk açan kişiyi ve yeniden açan görevliyi gösterir. Sohbet kayıtları etkinse ve bir hedef kanal seçildiyse kapatma işlemi, ilgili kişileri ve HTML dosyasını içeren bir kart gönderir. Botun bu kanalda **Dosya Ekle** izni olmalıdır. Yetkili ekip üyeleri sohbet kaydını talep kanalından da dışa aktarabilir.

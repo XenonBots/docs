@@ -2,6 +2,14 @@
 title: "Changelog"
 ---
 
+## December 4, 2026
+
+- **[Logs and protection](logs.md)** — Custom XenonBots icons and clearer layouts make it easier to read event details and moderation outcomes.
+- **[Invite tracking](invites-boosts.md)** — Confirmed new joins update the inviter leaderboard and can earn configured Premium role rewards.
+- **[Boost alerts](invites-boosts.md)** — The new card shows boost and level changes. The bot can use the configured fallback channel when Discord refuses the owner’s DM.
+- **[Giveaways](levels-giveaways.md)** — Results appear on the original card in the bot’s language for the server. Winners receive a short notification with a link to the result.
+- **[Tickets](tickets.md)** — Localized reopen and transcript cards identify the ticket and the people involved. The transcript card includes the exported file.
+
 ## November 2026
 
 - **Subscriptions:** Eligible monthly Tebex subscribers can switch to yearly from the dashboard and keep their remaining paid monthly access. See [Premium and billing](premium.md).

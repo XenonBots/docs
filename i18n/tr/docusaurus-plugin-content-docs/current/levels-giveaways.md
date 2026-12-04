@@ -33,3 +33,5 @@ Premium ile seviyeleri açın ve modülü etkinleştirin. Metin veya ses etkinli
 XP kazandıran yazılı ve sesli etkinlikleri seçin. Hariç tutulacak rol ve kanalları belirleyin. Bildirim kanalı, seviye ve ödül rolünü seçin. Rol sırasını kontrol edip `/rank` veya `/top` ile XP’ye bakın. Seviye mesajında `{user}` ve `{level}` kullanabilirsiniz.
 
 Çekiliş oluştururken ödülü, kanalı ve süreyi belirleyin. Durumu Tüm çekilişler bölümünden izleyin. Premium zamanlama, özel mesaj, birden fazla kazanan ve mesaj sayısı koşulları sunar. Kaydetmeden önce başlangıç ve bitiş saatlerini kontrol edin. [Komutlara](commands.md) ve [değişkenlere](message-variables.md) bakın.
+
+Çekiliş bittiğinde bot ilk kartı seçili dildeki sonuçla günceller. Kazananlar, çekiliş kanalındaki kısa bir mesajda sonuç bağlantısıyla birlikte etiketlenir. Asıl mesaj silindiyse bot, izni varsa yeni bir sonuç kartı gönderebilir.

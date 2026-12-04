@@ -33,3 +33,5 @@ Nutze zum Test einen privaten Kanal und prüfe Nachricht und Schaltfläche.
 Wähle berechtigte Text- und Sprachaktivitäten sowie ausgeschlossene Rollen und Kanäle. Lege den Hinweiskanal, das Level und die Belohnungsrolle fest. Prüfe die Rollenreihenfolge und kontrolliere XP mit `/rank` oder `/top`. In Nachrichten kannst du `{user}` und `{level}` verwenden.
 
 Für ein Gewinnspiel gib Preis, Kanal und Dauer an. Überprüfe den Status unter Alle Gewinnspiele. Premium bietet geplante Starts, eigene Nachrichten, mehrere Gewinner und Teilnahmebedingungen zur Nachrichtenanzahl. Prüfe Start- und Endzeit vor dem Speichern. Siehe [Befehle](commands.md) und [Variablen](message-variables.md).
+
+Am Ende aktualisiert der Bot die ursprüngliche Gewinnspielkarte in der eingestellten Sprache. Gewinner werden im Gewinnspielkanal in einem kurzen Hinweis mit Link zum Ergebnis erwähnt. Wurde die ursprüngliche Nachricht gelöscht, kann der Bot mit den nötigen Berechtigungen eine Ersatzkarte veröffentlichen.

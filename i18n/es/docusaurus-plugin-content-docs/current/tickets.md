@@ -31,3 +31,5 @@ El panel se ve en `#support`. Cada ticket se abre para su autor y el equipo asig
 ## Panel, asignación y atención
 
 En comportamiento y protección se configuran cuotas, horarios, espera y cierre o borrado automático. Los mensajes del sistema personalizan apertura y cierre. Los registros y transcripciones se pueden enviar al equipo cuando estén disponibles. El plan gratis incluye un botón y un ticket abierto por miembro. Si la categoría se llena, se avisa al miembro o se usa una categoría adicional según el ajuste. Consulta los [permisos](permissions.md) y las [variables](message-variables.md).
+
+Al reabrir un ticket, la tarjeta muestra su número, quién lo abrió y quién lo reabrió. Si las transcripciones están activadas y hay un canal de destino, al cerrar un ticket se publica allí una tarjeta con las personas implicadas y el archivo HTML. El bot necesita permiso para **adjuntar archivos** en ese canal. El personal autorizado también puede exportar la conversación desde el ticket.

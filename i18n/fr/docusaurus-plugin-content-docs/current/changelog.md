@@ -2,6 +2,14 @@
 title: "Notes de mise à jour"
 ---
 
+## 4 décembre 2026
+
+- **[Journaux et protection](logs.md)** — De nouvelles cartes avec les icônes XenonBots rendent les événements et les actions de modération plus lisibles.
+- **[Invitations](invites-boosts.md)** — Les nouvelles arrivées confirmées alimentent le classement et peuvent donner droit aux rôles de récompense Premium configurés.
+- **[Alertes de boost](invites-boosts.md)** — Les cartes indiquent les variations et le niveau du serveur. Le salon de secours configuré peut recevoir les alertes si Discord refuse le message privé.
+- **[Tirages](levels-giveaways.md)** — Le résultat apparaît sur la carte d’origine. Un court message renvoie les gagnants au résultat.
+- **[Tickets](tickets.md)** — La réouverture et l’export de la transcription utilisent des cartes traduites. La carte d’export contient le fichier de transcription.
+
 ## Novembre 2026
 
 - **Abonnements** — Les abonnés mensuels Tebex éligibles peuvent passer à l’année et conserver la durée mensuelle déjà payée. Consultez [Premium et facturation](premium.md).

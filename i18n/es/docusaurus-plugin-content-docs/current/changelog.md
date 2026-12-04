@@ -2,6 +2,14 @@
 title: "Registro de cambios"
 ---
 
+## 4 de diciembre de 2026
+
+- **[Registros y protección](logs.md)** — Las tarjetas con iconos de XenonBots muestran con más claridad los eventos y las acciones de moderación.
+- **[Invitaciones](invites-boosts.md)** — Las nuevas incorporaciones confirmadas actualizan la clasificación y pueden otorgar las recompensas de rol Premium configuradas.
+- **[Alertas de mejoras](invites-boosts.md)** — Las nuevas tarjetas muestran los cambios de cantidad y nivel. El bot puede usar el canal alternativo si Discord rechaza el mensaje directo.
+- **[Sorteos](levels-giveaways.md)** — El resultado aparece en la tarjeta original y los ganadores reciben un breve aviso con un enlace.
+- **[Tickets](tickets.md)** — La reapertura y la exportación usan tarjetas traducidas. La tarjeta de exportación incluye el archivo de la conversación.
+
 ## Noviembre de 2026
 
 - **Suscripciones** — Los suscriptores mensuales de Tebex que cumplen los requisitos pueden pasar al plan anual y conservar el tiempo mensual pagado. Consulta [Premium y facturación](premium.md).

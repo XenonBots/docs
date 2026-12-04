@@ -33,3 +33,5 @@ Testez dans un salon privé pour vérifier le message et le bouton.
 Choisissez les activités écrites et vocales qui rapportent de l’XP. Excluez les rôles ou salons voulus. Définissez le salon de notification, le niveau requis et le rôle de récompense. Vérifiez sa position et contrôlez l’XP avec `/rank` ou `/top`. Les messages peuvent utiliser `{user}` et `{level}`.
 
 Pour créer un tirage, indiquez le prix, le salon et la durée. Vérifiez son état dans la liste des tirages. Premium propose planification, messages personnalisés, plusieurs gagnants et conditions sur le nombre de messages. Vérifiez les heures avant d’enregistrer. Voir les [commandes](commands.md) et les [variables](message-variables.md).
+
+À la fin du tirage, le résultat apparaît sur la carte d’origine dans la langue configurée pour le bot. Les gagnants sont mentionnés dans un court message du salon du tirage, avec un lien vers le résultat. Si le message d’origine a été supprimé, le bot peut publier une nouvelle carte s’il en a la permission.
