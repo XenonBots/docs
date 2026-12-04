@@ -32,6 +32,8 @@ If no log arrives, reopen the event and check its switch, channel, and permissio
 
 Start with a private staff channel. Give the bot **View Channel**, **Send Messages**, and **Embed Links**, then enable Logs and choose the channel and color for each event you need. Free covers core moderation, member and message events. Open [moderation history](moderation-history.md) to review activity in the dashboard.
 
+Event logs and protection alerts use custom XenonBots icons to identify the event, people involved, and action taken. For changes such as a nickname or channel name, compare the previous and new values in the card.
+
 ## Fix paused events
 
 A log event can pause when its channel is missing or unsuitable. Select an available channel and save to resume. Run a test event after saving and check its channel, permissions and toggle. Staff channels for message edit and delete logs should have restricted access because the entries can include message content.

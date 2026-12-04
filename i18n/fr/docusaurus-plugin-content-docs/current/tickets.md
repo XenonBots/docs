@@ -31,3 +31,5 @@ Le panneau apparaît dans `#support` et chaque ticket s’ouvre pour son auteur 
 ## Panneau, attribution et suivi
 
 Réglez les heures, quotas, délais et actions automatiques dans les paramètres de protection. Les messages système gèrent l’ouverture et la fermeture. Envoyez les journaux et transcriptions à l’équipe lorsque l’option est disponible. L’offre gratuite propose un bouton et un ticket ouvert par membre. Si la catégorie est pleine, le bot avertit le membre ou utilise une catégorie supplémentaire selon le réglage. Voir les [droits](permissions.md) et les [variables](message-variables.md).
+
+Lors d’une réouverture, une carte indique le numéro du ticket, son auteur et la personne qui l’a rouvert. Si les transcriptions sont activées et qu’un salon de destination est choisi, la fermeture y publie une carte avec les personnes concernées et le fichier HTML. Le bot doit pouvoir **joindre des fichiers** dans ce salon. Le personnel autorisé peut également exporter la transcription depuis le ticket.

@@ -32,6 +32,8 @@ Kayıt gelmezse olay, kanal ve izinlere bakın.
 
 Özel ekip kanalı oluşturun. Bota kanalı görme, mesaj gönderme ve bağlantı yerleştirme izni verin. Kayıtları açıp her olay için kanal ve renk seçin. Temel moderasyon, üye ve mesaj olayları ücretsizdir. [Geçmişe](moderation-history.md) bakın.
 
+Olay kayıtları ve koruma uyarıları olayı, ilgili kişileri ve yapılan işlemi XenonBots simgeleriyle gösterir. Takma ad veya kanal adı değiştiğinde karttaki eski ve yeni değerleri karşılaştırabilirsiniz.
+
 ## Duraklayan olayı yeniden açma
 
 Kanal eksik veya uygun değilse başka kanal seçip kaydedin. Bir olay deneyin. Düzenlenen ve silinen mesaj kayıtları içerik gösterebileceği için ekip erişimiyle sınırlandırın.
