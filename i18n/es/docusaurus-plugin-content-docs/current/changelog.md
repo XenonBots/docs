@@ -2,6 +2,10 @@
 title: "Registro de cambios"
 ---
 
+## 7 de diciembre de 2026
+
+- **[Copias de seguridad y restauración del servidor](server-backups.md)** — Las copias de Premium se programan a las 00:00 y 12:00 UTC. Conserva hasta 14 copias automáticas y 2 manuales de los últimos 7 días y previsualiza la restauración completa o selectiva antes de aplicarla.
+
 ## 4 de diciembre de 2026
 
 - **[Registros y protección](logs.md)** — Las tarjetas con iconos de XenonBots muestran con más claridad los eventos y las acciones de moderación.

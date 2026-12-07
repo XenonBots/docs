@@ -2,6 +2,10 @@
 title: "Changelog"
 ---
 
+## December 7, 2026
+
+- **[Server backups and restore](server-backups.md)** — Premium servers get automatic backups at 00:00 and 12:00 UTC. Keep up to 14 scheduled and 2 manual backups from the last 7 days, and preview a full or selective restore before applying it.
+
 ## December 4, 2026
 
 - **[Logs and protection](logs.md)** — Custom XenonBots icons and clearer layouts make it easier to read event details and moderation outcomes.

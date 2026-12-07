@@ -2,6 +2,10 @@
 title: "Değişiklik geçmişi"
 ---
 
+## 7 Aralık 2026
+
+- **[Sunucu yedekleme ve geri yükleme](server-backups.md)** — Premium yedekleri 00:00 ve 12:00 UTC saatlerinde planlanır. Son 7 güne ait en fazla 14 otomatik ve 2 manuel yedeğe erişebilir, tam veya seçili öğeleri kapsayan geri yüklemeyi uygulamadan önce önizleyebilirsin.
+
 ## 4 Aralık 2026
 
 - **[Kayıtlar ve koruma](logs.md)** — XenonBots simgeleriyle yenilenen kartlarda olay ayrıntıları ve moderasyon işlemleri daha kolay okunuyor.

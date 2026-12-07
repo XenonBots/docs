@@ -9,6 +9,7 @@ The public documentation site for XenonBots, available in seven languages.
 - [Install XenonBots](https://docs.xenonbots.com/setup/) and [navigate the dashboard](https://docs.xenonbots.com/dashboard/).
 - Look up [Discord commands](https://docs.xenonbots.com/commands/), [command permissions](https://docs.xenonbots.com/command-settings/), and [message variables](https://docs.xenonbots.com/message-variables/).
 - Configure [welcomes and join roles](https://docs.xenonbots.com/welcome-goodbye/), [tickets](https://docs.xenonbots.com/tickets/), or [server protection](https://docs.xenonbots.com/automod-antinuke/).
+- [Back up and restore your server structure](https://docs.xenonbots.com/server-backups/) with XenonBots Premium.
 - Read the [FAQ](https://docs.xenonbots.com/faq/) or get help with [troubleshooting](https://docs.xenonbots.com/troubleshooting/).
 
 ## Contributing
