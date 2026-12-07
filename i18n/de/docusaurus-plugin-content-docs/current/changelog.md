@@ -2,6 +2,10 @@
 title: "Neuigkeiten"
 ---
 
+## 7. Dezember 2026
+
+- **[Server-Backups und Wiederherstellung](server-backups.md)** — Premium-Backups sind für 00:00 und 12:00 UTC geplant. Es stehen bis zu 14 automatische und 2 manuelle Backups aus den letzten 7 Tagen zur Verfügung. Zeige eine Vorschau an, bevor du die gesamte Struktur oder einzelne Elemente wiederherstellst.
+
 ## 4. Dezember 2026
 
 - **[Protokolle und Schutz](logs.md)** — Neue Karten mit XenonBots-Symbolen zeigen Ereignisse und Moderationsmaßnahmen übersichtlicher.
